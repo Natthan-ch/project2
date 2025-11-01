@@ -1,0 +1,2559 @@
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 16:19:30
+================================================================================
+[2025-11-01 16:19:30] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 16:19:30] [WARNING] Sound file not found: explode.wav
+[2025-11-01 16:19:30] [WARNING] Sound file not found: die.wav
+[2025-11-01 16:19:30] [WARNING] Sound file not found: jump.wav
+[2025-11-01 16:19:30] [WARNING] Sound file not found: hit.wav
+[2025-11-01 16:19:30] [INFO] Sound files loaded successfully
+[2025-11-01 16:19:30] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 16:19:30] [INFO] Initialized 3 stages
+[2025-11-01 16:19:30] [INFO] Game objects initialized
+[2025-11-01 16:19:30] [INFO] Stage setup complete
+[2025-11-01 16:19:30] [INFO] Main menu displayed
+[2025-11-01 16:19:30] [INFO] Preloading game images...
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 16:19:30] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 16:19:30] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 16:19:30] [INFO] Application initialized successfully
+[2025-11-01 16:19:33] [INFO] Starting new game...
+[2025-11-01 16:19:33] [INFO] Initialized 3 stages
+[2025-11-01 16:19:33] [INFO] GameController initialized
+[2025-11-01 16:19:33] [INFO] New game started
+[2025-11-01 16:19:33] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 16:19:33] [INFO] Game started successfully
+[2025-11-01 16:19:34] [INFO] Player jumped
+[2025-11-01 16:19:35] [INFO] Player jumped
+[2025-11-01 16:19:35] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 16:19:35] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 16:19:35] [INFO] Player respawned
+[2025-11-01 16:19:35] [ERROR] Unexpected error in game loop: null
+[2025-11-01 16:19:35] [INFO] Player jumped
+[2025-11-01 16:19:36] [INFO] Player jumped
+[2025-11-01 16:19:37] [INFO] Player shot bullet at (380.0, 516.6666666666666)
+[2025-11-01 16:19:37] [INFO] Player shot bullet at (450.0, 516.6666666666666)
+[2025-11-01 16:19:37] [INFO] Player shot bullet at (560.0, 516.6666666666666)
+[2025-11-01 16:19:38] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 16:19:38] [INFO] Player shot bullet at (625.0, 516.6666666666666)
+[2025-11-01 16:19:38] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 16:19:38] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 16:19:38] [INFO] Boss hit! HP: 38, Score: 40
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 16:46:32
+================================================================================
+[2025-11-01 16:46:32] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 16:46:32] [WARNING] Sound file not found: explode.wav
+[2025-11-01 16:46:32] [WARNING] Sound file not found: die.wav
+[2025-11-01 16:46:32] [WARNING] Sound file not found: jump.wav
+[2025-11-01 16:46:32] [WARNING] Sound file not found: hit.wav
+[2025-11-01 16:46:32] [INFO] Sound files loaded successfully
+[2025-11-01 16:46:32] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 16:46:32] [INFO] Initialized 3 stages
+[2025-11-01 16:46:32] [INFO] Application stopping...
+[2025-11-01 16:46:32] [INFO] Sound manager cleaned up
+================================================================================
+GAME SESSION ENDED: 2025-11-01 16:46:32
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 16:46:58
+================================================================================
+[2025-11-01 16:46:58] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 16:46:58] [WARNING] Sound file not found: explode.wav
+[2025-11-01 16:46:58] [WARNING] Sound file not found: die.wav
+[2025-11-01 16:46:58] [WARNING] Sound file not found: jump.wav
+[2025-11-01 16:46:58] [WARNING] Sound file not found: hit.wav
+[2025-11-01 16:46:58] [INFO] Sound files loaded successfully
+[2025-11-01 16:46:58] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 16:46:58] [INFO] Initialized 3 stages
+[2025-11-01 16:46:58] [INFO] Application stopping...
+[2025-11-01 16:46:58] [INFO] Sound manager cleaned up
+================================================================================
+GAME SESSION ENDED: 2025-11-01 16:46:58
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 16:48:04
+================================================================================
+[2025-11-01 16:48:04] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 16:48:04] [WARNING] Sound file not found: explode.wav
+[2025-11-01 16:48:04] [WARNING] Sound file not found: die.wav
+[2025-11-01 16:48:04] [WARNING] Sound file not found: jump.wav
+[2025-11-01 16:48:04] [WARNING] Sound file not found: hit.wav
+[2025-11-01 16:48:04] [INFO] Sound files loaded successfully
+[2025-11-01 16:48:04] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 16:48:04] [INFO] Initialized 3 stages
+[2025-11-01 16:48:04] [INFO] Application stopping...
+[2025-11-01 16:48:04] [INFO] Sound manager cleaned up
+================================================================================
+GAME SESSION ENDED: 2025-11-01 16:48:04
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 17:38:17
+================================================================================
+[2025-11-01 17:38:17] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 17:38:17] [WARNING] Sound file not found: explode.wav
+[2025-11-01 17:38:17] [WARNING] Sound file not found: die.wav
+[2025-11-01 17:38:17] [WARNING] Sound file not found: jump.wav
+[2025-11-01 17:38:17] [WARNING] Sound file not found: hit.wav
+[2025-11-01 17:38:17] [INFO] Sound files loaded successfully
+[2025-11-01 17:38:17] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 17:38:17] [INFO] Initialized 3 stages
+[2025-11-01 17:38:17] [INFO] Application stopping...
+[2025-11-01 17:38:17] [INFO] Sound manager cleaned up
+================================================================================
+GAME SESSION ENDED: 2025-11-01 17:38:17
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 17:40:01
+================================================================================
+[2025-11-01 17:40:01] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 17:40:01] [WARNING] Sound file not found: explode.wav
+[2025-11-01 17:40:01] [WARNING] Sound file not found: die.wav
+[2025-11-01 17:40:01] [WARNING] Sound file not found: jump.wav
+[2025-11-01 17:40:01] [WARNING] Sound file not found: hit.wav
+[2025-11-01 17:40:01] [INFO] Sound files loaded successfully
+[2025-11-01 17:40:01] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 17:40:01] [INFO] Initialized 3 stages
+[2025-11-01 17:40:01] [INFO] Game objects initialized
+[2025-11-01 17:40:01] [INFO] Stage setup complete
+[2025-11-01 17:40:01] [INFO] Main menu displayed
+[2025-11-01 17:40:01] [INFO] Preloading game images...
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 17:40:01] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 17:40:01] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 17:40:01] [INFO] Application initialized successfully
+[2025-11-01 17:40:02] [INFO] Starting new game...
+[2025-11-01 17:40:02] [INFO] Initialized 3 stages
+[2025-11-01 17:40:02] [INFO] GameController initialized
+[2025-11-01 17:40:02] [INFO] New game started
+[2025-11-01 17:40:02] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 17:40:02] [INFO] Game started successfully
+[2025-11-01 17:40:03] [INFO] Player jumped
+[2025-11-01 17:40:04] [INFO] Player jumped
+[2025-11-01 17:40:04] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 17:40:04] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 17:40:04] [INFO] Player respawned
+[2025-11-01 17:40:04] [ERROR] Unexpected error in game loop: null
+[2025-11-01 17:40:04] [INFO] Player jumped
+[2025-11-01 17:40:05] [INFO] Player jumped
+[2025-11-01 17:40:06] [INFO] Player jumped
+[2025-11-01 17:40:06] [INFO] Player jumped
+[2025-11-01 17:40:07] [INFO] Player jumped
+[2025-11-01 17:40:09] [INFO] Player jumped
+[2025-11-01 17:40:10] [INFO] Player jumped
+[2025-11-01 17:40:10] [INFO] Player jumped
+[2025-11-01 17:40:11] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 17:40:11] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 17:40:11] [INFO] Player respawned
+[2025-11-01 17:40:11] [ERROR] Unexpected error in game loop: null
+[2025-11-01 17:40:11] [INFO] Player jumped
+[2025-11-01 17:40:13] [INFO] Exiting game...
+[2025-11-01 17:40:13] [INFO] Game stopped
+[2025-11-01 17:40:13] [INFO] Sound manager cleaned up
+[2025-11-01 17:40:13] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 17:40:13
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 17:45:26
+================================================================================
+[2025-11-01 17:45:26] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 17:45:26] [WARNING] Sound file not found: explode.wav
+[2025-11-01 17:45:26] [WARNING] Sound file not found: die.wav
+[2025-11-01 17:45:26] [WARNING] Sound file not found: jump.wav
+[2025-11-01 17:45:26] [WARNING] Sound file not found: hit.wav
+[2025-11-01 17:45:26] [INFO] Sound files loaded successfully
+[2025-11-01 17:45:26] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 17:45:26] [INFO] Initialized 3 stages
+[2025-11-01 17:45:26] [INFO] Game objects initialized
+[2025-11-01 17:45:26] [INFO] Stage setup complete
+[2025-11-01 17:45:26] [INFO] Main menu displayed
+[2025-11-01 17:45:26] [INFO] Preloading game images...
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 17:45:26] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 17:45:26] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 17:45:26] [INFO] Application initialized successfully
+[2025-11-01 17:45:28] [INFO] Starting new game...
+[2025-11-01 17:45:28] [INFO] Initialized 3 stages
+[2025-11-01 17:45:28] [INFO] GameController initialized
+[2025-11-01 17:45:28] [INFO] New game started
+[2025-11-01 17:45:28] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 17:45:28] [INFO] Game started successfully
+[2025-11-01 17:45:28] [INFO] Player jumped
+[2025-11-01 17:45:29] [INFO] Player jumped
+[2025-11-01 17:45:30] [INFO] Player jumped
+[2025-11-01 17:45:30] [INFO] Player jumped
+[2025-11-01 17:45:31] [INFO] Player shot bullet at (415.0, 516.6666666666666)
+[2025-11-01 17:45:32] [INFO] Player shot bullet at (415.0, 516.6666666666666)
+[2025-11-01 17:45:32] [INFO] Player shot bullet at (415.0, 516.6666666666666)
+[2025-11-01 17:45:32] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 17:45:32] [INFO] Player shot bullet at (415.0, 516.6666666666666)
+[2025-11-01 17:45:32] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 17:45:32] [INFO] Player jumped
+[2025-11-01 17:45:33] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 17:45:33] [INFO] Boss hit! HP: 38, Score: 40
+[2025-11-01 17:45:33] [INFO] Player shot bullet at (460.0, 495.6666666666668)
+[2025-11-01 17:45:33] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:33] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:34] [INFO] Boss hit! HP: 35, Score: 50
+[2025-11-01 17:45:34] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:34] [INFO] Boss hit! HP: 32, Score: 60
+[2025-11-01 17:45:34] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:34] [INFO] Boss hit! HP: 29, Score: 70
+[2025-11-01 17:45:34] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:34] [INFO] Boss hit! HP: 26, Score: 80
+[2025-11-01 17:45:35] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:35] [INFO] Boss hit! HP: 23, Score: 90
+[2025-11-01 17:45:35] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:35] [INFO] Boss hit! HP: 20, Score: 100
+[2025-11-01 17:45:35] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:35] [INFO] Boss hit! HP: 17, Score: 110
+[2025-11-01 17:45:35] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:35] [INFO] Boss hit! HP: 14, Score: 120
+[2025-11-01 17:45:36] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:36] [INFO] Boss hit! HP: 11, Score: 130
+[2025-11-01 17:45:36] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:36] [INFO] Boss hit! HP: 8, Score: 140
+[2025-11-01 17:45:36] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:36] [INFO] Boss hit! HP: 5, Score: 150
+[2025-11-01 17:45:36] [INFO] Player shot bullet at (460.0, 516.6666666666666)
+[2025-11-01 17:45:36] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 17:45:36] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 17:45:36] [INFO] Player respawned
+[2025-11-01 17:45:36] [ERROR] Unexpected error in game loop: null
+[2025-11-01 17:45:36] [INFO] Boss hit! HP: 2, Score: 160
+[2025-11-01 17:45:37] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 17:45:37] [INFO] Boss hit! HP: 0, Score: 170
+[2025-11-01 17:45:37] [INFO] Boss defeated! Score: 170
+[2025-11-01 17:45:37] [INFO] Advanced to stage 2
+[2025-11-01 17:45:37] [INFO] Moving to stage 2
+[2025-11-01 17:45:37] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 17:45:38] [INFO] Boss hit! HP: 67, Score: 685
+[2025-11-01 17:45:41] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 17:45:41] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 17:45:41] [INFO] Player respawned
+[2025-11-01 17:45:41] [ERROR] Unexpected error in game loop: null
+[2025-11-01 17:45:46] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 17:45:46] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 17:45:46] [INFO] Out of lives - Game Over
+[2025-11-01 17:45:46] [ERROR] Game Over: No lives remaining
+[2025-11-01 17:45:46] [INFO] Game ended - Won: false, Final Score: 685
+[2025-11-01 17:48:23] [INFO] Exiting game...
+[2025-11-01 17:48:23] [INFO] Game stopped
+[2025-11-01 17:48:23] [INFO] Sound manager cleaned up
+[2025-11-01 17:48:23] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 17:48:23
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 17:48:41
+================================================================================
+[2025-11-01 17:48:41] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 17:48:41] [WARNING] Sound file not found: explode.wav
+[2025-11-01 17:48:41] [WARNING] Sound file not found: die.wav
+[2025-11-01 17:48:41] [WARNING] Sound file not found: jump.wav
+[2025-11-01 17:48:41] [WARNING] Sound file not found: hit.wav
+[2025-11-01 17:48:41] [INFO] Sound files loaded successfully
+[2025-11-01 17:48:41] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 17:48:41] [INFO] Initialized 3 stages
+[2025-11-01 17:48:41] [INFO] Game objects initialized
+[2025-11-01 17:48:41] [INFO] Stage setup complete
+[2025-11-01 17:48:41] [INFO] Main menu displayed
+[2025-11-01 17:48:41] [INFO] Preloading game images...
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 17:48:41] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 17:48:41] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 17:48:41] [INFO] Application initialized successfully
+[2025-11-01 17:48:44] [INFO] Starting new game...
+[2025-11-01 17:48:44] [INFO] Initialized 3 stages
+[2025-11-01 17:48:44] [INFO] GameController initialized
+[2025-11-01 17:48:44] [INFO] New game started
+[2025-11-01 17:48:44] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 17:48:44] [INFO] Game started successfully
+[2025-11-01 17:48:47] [INFO] Player jumped
+[2025-11-01 17:48:47] [INFO] Player jumped
+[2025-11-01 17:48:48] [INFO] Player jumped
+[2025-11-01 17:48:48] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 17:48:48] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 17:48:48] [INFO] Player respawned
+[2025-11-01 17:48:48] [ERROR] Unexpected error in game loop: null
+[2025-11-01 17:48:49] [INFO] Player jumped
+[2025-11-01 17:48:50] [INFO] Player jumped
+[2025-11-01 17:50:00] [INFO] Exiting game...
+[2025-11-01 17:50:00] [INFO] Game stopped
+[2025-11-01 17:50:00] [INFO] Sound manager cleaned up
+[2025-11-01 17:50:00] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 17:50:00
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 17:51:24
+================================================================================
+[2025-11-01 17:51:24] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 17:51:24] [WARNING] Sound file not found: explode.wav
+[2025-11-01 17:51:24] [WARNING] Sound file not found: die.wav
+[2025-11-01 17:51:24] [WARNING] Sound file not found: jump.wav
+[2025-11-01 17:51:24] [WARNING] Sound file not found: hit.wav
+[2025-11-01 17:51:24] [INFO] Sound files loaded successfully
+[2025-11-01 17:51:24] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 17:51:24] [INFO] Initialized 3 stages
+[2025-11-01 17:51:24] [INFO] Game objects initialized
+[2025-11-01 17:51:24] [INFO] Stage setup complete
+[2025-11-01 17:51:24] [INFO] Main menu displayed
+[2025-11-01 17:51:24] [INFO] Preloading game images...
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 17:51:24] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 17:51:24] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 17:51:24] [INFO] Application initialized successfully
+[2025-11-01 17:51:34] [INFO] Starting new game...
+[2025-11-01 17:51:34] [INFO] Initialized 3 stages
+[2025-11-01 17:51:34] [INFO] GameController initialized
+[2025-11-01 17:51:34] [INFO] New game started
+[2025-11-01 17:51:34] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 17:51:34] [INFO] Game started successfully
+[2025-11-01 17:51:35] [INFO] Player jumped
+[2025-11-01 17:51:36] [INFO] Player jumped
+[2025-11-01 17:51:36] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 17:51:36] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 17:51:36] [INFO] Player respawned
+[2025-11-01 17:51:36] [ERROR] Unexpected error in game loop: null
+[2025-11-01 17:51:36] [INFO] Player jumped
+[2025-11-01 17:51:37] [INFO] Player jumped
+[2025-11-01 17:51:37] [INFO] Player jumped
+[2025-11-01 17:51:38] [INFO] Player jumped
+[2025-11-01 17:51:38] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 17:51:38] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 17:51:38] [INFO] Player respawned
+[2025-11-01 17:51:38] [ERROR] Unexpected error in game loop: null
+[2025-11-01 17:51:38] [INFO] Player jumped
+[2025-11-01 17:51:39] [INFO] Player jumped
+[2025-11-01 17:51:40] [INFO] Player jumped
+[2025-11-01 17:51:40] [INFO] Player jumped
+[2025-11-01 17:51:41] [INFO] Player jumped
+[2025-11-01 17:51:42] [INFO] Player jumped
+[2025-11-01 17:51:43] [INFO] Player jumped
+[2025-11-01 17:51:44] [INFO] Player jumped
+[2025-11-01 17:51:44] [INFO] Player jumped
+[2025-11-01 17:51:45] [INFO] Player jumped
+[2025-11-01 17:51:47] [INFO] Exiting game...
+[2025-11-01 17:51:47] [INFO] Game stopped
+[2025-11-01 17:51:47] [INFO] Sound manager cleaned up
+[2025-11-01 17:51:47] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 17:51:47
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 17:54:50
+================================================================================
+[2025-11-01 17:54:50] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 17:54:50] [WARNING] Sound file not found: explode.wav
+[2025-11-01 17:54:50] [WARNING] Sound file not found: die.wav
+[2025-11-01 17:54:50] [WARNING] Sound file not found: jump.wav
+[2025-11-01 17:54:50] [WARNING] Sound file not found: hit.wav
+[2025-11-01 17:54:50] [INFO] Sound files loaded successfully
+[2025-11-01 17:54:50] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 17:54:50] [INFO] Initialized 3 stages
+[2025-11-01 17:54:50] [INFO] Game objects initialized
+[2025-11-01 17:54:50] [INFO] Stage setup complete
+[2025-11-01 17:54:50] [INFO] Main menu displayed
+[2025-11-01 17:54:50] [INFO] Preloading game images...
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 17:54:50] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 17:54:50] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 17:54:50] [INFO] Application initialized successfully
+[2025-11-01 17:54:51] [INFO] Starting new game...
+[2025-11-01 17:54:51] [INFO] Initialized 3 stages
+[2025-11-01 17:54:51] [INFO] GameController initialized
+[2025-11-01 17:54:51] [INFO] New game started
+[2025-11-01 17:54:51] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 17:54:51] [INFO] Game started successfully
+[2025-11-01 17:54:53] [INFO] Player jumped
+[2025-11-01 17:54:53] [INFO] Player jumped
+[2025-11-01 17:54:54] [INFO] Player jumped
+[2025-11-01 17:54:55] [INFO] Player jumped
+[2025-11-01 17:54:55] [INFO] Player jumped
+[2025-11-01 17:54:56] [INFO] Player jumped
+[2025-11-01 17:54:56] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 17:54:56] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 17:54:56] [INFO] Player respawned
+[2025-11-01 17:54:56] [ERROR] Unexpected error in game loop: null
+[2025-11-01 17:54:56] [INFO] Player jumped
+[2025-11-01 17:54:57] [INFO] Player jumped
+[2025-11-01 17:54:58] [INFO] Player jumped
+[2025-11-01 17:54:58] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 17:54:58] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 17:54:58] [INFO] Player respawned
+[2025-11-01 17:54:58] [ERROR] Unexpected error in game loop: null
+[2025-11-01 17:54:59] [INFO] Player jumped
+[2025-11-01 17:55:01] [INFO] Exiting game...
+[2025-11-01 17:55:01] [INFO] Game stopped
+[2025-11-01 17:55:01] [INFO] Sound manager cleaned up
+[2025-11-01 17:55:01] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 17:55:01
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 17:55:44
+================================================================================
+[2025-11-01 17:55:44] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 17:55:44] [WARNING] Sound file not found: explode.wav
+[2025-11-01 17:55:44] [WARNING] Sound file not found: die.wav
+[2025-11-01 17:55:44] [WARNING] Sound file not found: jump.wav
+[2025-11-01 17:55:44] [WARNING] Sound file not found: hit.wav
+[2025-11-01 17:55:44] [INFO] Sound files loaded successfully
+[2025-11-01 17:55:44] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 17:55:44] [INFO] Initialized 3 stages
+[2025-11-01 17:55:44] [INFO] Game objects initialized
+[2025-11-01 17:55:44] [INFO] Stage setup complete
+[2025-11-01 17:55:44] [INFO] Main menu displayed
+[2025-11-01 17:55:44] [INFO] Preloading game images...
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 17:55:44] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 17:55:44] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 17:55:44] [INFO] Application initialized successfully
+[2025-11-01 17:55:53] [INFO] Starting new game...
+[2025-11-01 17:55:53] [INFO] Initialized 3 stages
+[2025-11-01 17:55:53] [INFO] GameController initialized
+[2025-11-01 17:55:53] [INFO] New game started
+[2025-11-01 17:55:53] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 17:55:53] [INFO] Game started successfully
+[2025-11-01 17:55:53] [INFO] Player jumped
+[2025-11-01 17:55:57] [INFO] Exiting game...
+[2025-11-01 17:55:57] [INFO] Game stopped
+[2025-11-01 17:55:57] [INFO] Sound manager cleaned up
+[2025-11-01 17:55:57] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 17:55:57
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 17:58:22
+================================================================================
+[2025-11-01 17:58:22] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 17:58:22] [WARNING] Sound file not found: explode.wav
+[2025-11-01 17:58:22] [WARNING] Sound file not found: die.wav
+[2025-11-01 17:58:22] [WARNING] Sound file not found: jump.wav
+[2025-11-01 17:58:22] [WARNING] Sound file not found: hit.wav
+[2025-11-01 17:58:22] [INFO] Sound files loaded successfully
+[2025-11-01 17:58:22] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 17:58:22] [INFO] Initialized 3 stages
+[2025-11-01 17:58:22] [INFO] Game objects initialized
+[2025-11-01 17:58:22] [INFO] Stage setup complete
+[2025-11-01 17:58:22] [INFO] Main menu displayed
+[2025-11-01 17:58:22] [INFO] Preloading game images...
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 17:58:22] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 17:58:22] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 17:58:22] [INFO] Application initialized successfully
+[2025-11-01 17:58:23] [INFO] Starting new game...
+[2025-11-01 17:58:23] [INFO] Initialized 3 stages
+[2025-11-01 17:58:23] [INFO] GameController initialized
+[2025-11-01 17:58:23] [INFO] New game started
+[2025-11-01 17:58:23] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 17:58:23] [INFO] Game started successfully
+[2025-11-01 17:58:25] [INFO] Player jumped
+[2025-11-01 17:58:26] [INFO] Player jumped
+[2025-11-01 17:58:28] [INFO] Exiting game...
+[2025-11-01 17:58:28] [INFO] Game stopped
+[2025-11-01 17:58:28] [INFO] Sound manager cleaned up
+[2025-11-01 17:58:28] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 17:58:28
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:00:39
+================================================================================
+[2025-11-01 18:00:39] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:00:39] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:00:39] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:00:39] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:00:39] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:00:39] [INFO] Sound files loaded successfully
+[2025-11-01 18:00:39] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:00:39] [INFO] Initialized 3 stages
+[2025-11-01 18:00:39] [INFO] Game objects initialized
+[2025-11-01 18:00:39] [INFO] Stage setup complete
+[2025-11-01 18:00:39] [INFO] Main menu displayed
+[2025-11-01 18:00:39] [INFO] Preloading game images...
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:00:39] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:00:39] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:00:39] [INFO] Application initialized successfully
+[2025-11-01 18:00:45] [INFO] Starting new game...
+[2025-11-01 18:00:45] [INFO] Initialized 3 stages
+[2025-11-01 18:00:45] [INFO] GameController initialized
+[2025-11-01 18:00:45] [INFO] New game started
+[2025-11-01 18:00:45] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:00:45] [INFO] Game started successfully
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:01:35
+================================================================================
+[2025-11-01 18:01:35] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:01:35] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:01:35] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:01:35] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:01:35] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:01:35] [INFO] Sound files loaded successfully
+[2025-11-01 18:01:35] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:01:35] [INFO] Initialized 3 stages
+[2025-11-01 18:01:36] [INFO] Game objects initialized
+[2025-11-01 18:01:36] [INFO] Stage setup complete
+[2025-11-01 18:01:36] [INFO] Main menu displayed
+[2025-11-01 18:01:36] [INFO] Preloading game images...
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:01:36] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:01:36] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:01:36] [INFO] Application initialized successfully
+[2025-11-01 18:01:38] [INFO] Starting new game...
+[2025-11-01 18:01:38] [INFO] Initialized 3 stages
+[2025-11-01 18:01:38] [INFO] GameController initialized
+[2025-11-01 18:01:38] [INFO] New game started
+[2025-11-01 18:01:38] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:01:38] [INFO] Game started successfully
+[2025-11-01 18:01:39] [INFO] Player jumped
+[2025-11-01 18:01:40] [INFO] Player jumped
+[2025-11-01 18:01:40] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 18:01:40] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 18:01:40] [INFO] Player respawned
+[2025-11-01 18:01:40] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:01:40] [INFO] Player jumped
+[2025-11-01 18:01:42] [INFO] Exiting game...
+[2025-11-01 18:01:42] [INFO] Game stopped
+[2025-11-01 18:01:42] [INFO] Sound manager cleaned up
+[2025-11-01 18:01:42] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 18:01:42
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:03:19
+================================================================================
+[2025-11-01 18:03:19] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:03:19] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:03:19] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:03:19] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:03:19] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:03:19] [INFO] Sound files loaded successfully
+[2025-11-01 18:03:19] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:03:19] [INFO] Initialized 3 stages
+[2025-11-01 18:03:20] [INFO] Game objects initialized
+[2025-11-01 18:03:20] [INFO] Stage setup complete
+[2025-11-01 18:03:20] [INFO] Main menu displayed
+[2025-11-01 18:03:20] [INFO] Preloading game images...
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:03:20] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:03:20] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:03:20] [INFO] Application initialized successfully
+[2025-11-01 18:03:21] [INFO] Starting new game...
+[2025-11-01 18:03:21] [INFO] Initialized 3 stages
+[2025-11-01 18:03:21] [INFO] GameController initialized
+[2025-11-01 18:03:21] [INFO] New game started
+[2025-11-01 18:03:21] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:03:21] [INFO] Game started successfully
+[2025-11-01 18:03:22] [INFO] Player jumped
+[2025-11-01 18:03:22] [INFO] Player jumped
+[2025-11-01 18:03:23] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 18:03:23] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 18:03:23] [INFO] Player respawned
+[2025-11-01 18:03:23] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:03:23] [INFO] Player jumped
+[2025-11-01 18:03:24] [INFO] Player jumped
+[2025-11-01 18:03:24] [INFO] Player jumped
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:04:28
+================================================================================
+[2025-11-01 18:04:28] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:04:28] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:04:28] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:04:28] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:04:28] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:04:28] [INFO] Sound files loaded successfully
+[2025-11-01 18:04:28] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:04:28] [INFO] Initialized 3 stages
+[2025-11-01 18:04:28] [INFO] Game objects initialized
+[2025-11-01 18:04:28] [INFO] Stage setup complete
+[2025-11-01 18:04:28] [INFO] Main menu displayed
+[2025-11-01 18:04:28] [INFO] Preloading game images...
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:04:28] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:04:28] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:04:28] [INFO] Application initialized successfully
+[2025-11-01 18:04:31] [INFO] Starting new game...
+[2025-11-01 18:04:31] [INFO] Initialized 3 stages
+[2025-11-01 18:04:31] [INFO] GameController initialized
+[2025-11-01 18:04:31] [INFO] New game started
+[2025-11-01 18:04:31] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:04:31] [INFO] Game started successfully
+[2025-11-01 18:04:32] [INFO] Exiting game...
+[2025-11-01 18:04:32] [INFO] Game stopped
+[2025-11-01 18:04:32] [INFO] Sound manager cleaned up
+[2025-11-01 18:04:32] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 18:04:32
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:11:26
+================================================================================
+[2025-11-01 18:11:26] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:11:26] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:11:26] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:11:26] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:11:26] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:11:26] [INFO] Sound files loaded successfully
+[2025-11-01 18:11:26] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:11:27] [INFO] Initialized 3 stages
+[2025-11-01 18:11:27] [INFO] Game objects initialized
+[2025-11-01 18:11:27] [INFO] Stage setup complete
+[2025-11-01 18:11:27] [INFO] Main menu displayed
+[2025-11-01 18:11:27] [INFO] Preloading game images...
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:11:27] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:11:27] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:11:27] [INFO] Application initialized successfully
+[2025-11-01 18:11:29] [INFO] Starting new game...
+[2025-11-01 18:11:29] [INFO] Initialized 3 stages
+[2025-11-01 18:11:29] [INFO] GameController initialized
+[2025-11-01 18:11:29] [INFO] New game started
+[2025-11-01 18:11:29] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:11:29] [INFO] Game started successfully
+[2025-11-01 18:11:30] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:30] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:30] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:30] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:31] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:31] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 18:11:31] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:31] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 18:11:31] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:31] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 18:11:32] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:32] [INFO] Boss hit! HP: 38, Score: 40
+[2025-11-01 18:11:32] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:32] [INFO] Boss hit! HP: 35, Score: 50
+[2025-11-01 18:11:32] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:32] [INFO] Boss hit! HP: 32, Score: 60
+[2025-11-01 18:11:32] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:32] [INFO] Boss hit! HP: 29, Score: 70
+[2025-11-01 18:11:32] [INFO] Player shot bullet at (200.0, 516.6666666666666)
+[2025-11-01 18:11:33] [INFO] Boss hit! HP: 26, Score: 80
+[2025-11-01 18:11:33] [INFO] Player shot bullet at (240.0, 516.6666666666666)
+[2025-11-01 18:11:33] [INFO] Boss hit! HP: 23, Score: 90
+[2025-11-01 18:11:33] [INFO] Player shot bullet at (310.0, 516.6666666666666)
+[2025-11-01 18:11:33] [INFO] Boss hit! HP: 20, Score: 100
+[2025-11-01 18:11:33] [INFO] Player shot bullet at (400.0, 516.6666666666666)
+[2025-11-01 18:11:33] [INFO] Boss hit! HP: 17, Score: 110
+[2025-11-01 18:11:33] [INFO] Boss hit! HP: 14, Score: 120
+[2025-11-01 18:11:34] [INFO] Player shot bullet at (490.0, 516.6666666666666)
+[2025-11-01 18:11:34] [INFO] Boss hit! HP: 11, Score: 130
+[2025-11-01 18:11:34] [INFO] Boss hit! HP: 8, Score: 140
+[2025-11-01 18:11:34] [INFO] Player shot bullet at (580.0, 516.6666666666666)
+[2025-11-01 18:11:34] [INFO] Boss hit! HP: 5, Score: 150
+[2025-11-01 18:11:34] [INFO] Player shot bullet at (655.0, 516.6666666666666)
+[2025-11-01 18:11:34] [INFO] Boss hit! HP: 2, Score: 160
+[2025-11-01 18:11:34] [INFO] Boss hit! HP: 0, Score: 170
+[2025-11-01 18:11:34] [INFO] Boss defeated! Score: 170
+[2025-11-01 18:11:34] [INFO] Advanced to stage 2
+[2025-11-01 18:11:34] [INFO] Moving to stage 2
+[2025-11-01 18:11:34] [INFO] Player shot bullet at (135.0, 516.6666666666666)
+[2025-11-01 18:11:35] [INFO] Player shot bullet at (180.0, 516.6666666666666)
+[2025-11-01 18:11:35] [INFO] Player jumped
+[2025-11-01 18:11:35] [INFO] Player shot bullet at (180.0, 464.6666666666667)
+[2025-11-01 18:11:35] [INFO] Player shot bullet at (180.0, 389.0666666666668)
+[2025-11-01 18:11:35] [INFO] Player shot bullet at (180.0, 495.6666666666668)
+[2025-11-01 18:11:35] [INFO] Player jumped
+[2025-11-01 18:11:36] [INFO] Boss hit! HP: 67, Score: 685
+[2025-11-01 18:11:36] [INFO] Player shot bullet at (180.0, 385.46666666666675)
+[2025-11-01 18:11:36] [INFO] Boss hit! HP: 64, Score: 700
+[2025-11-01 18:11:36] [INFO] Player shot bullet at (180.0, 421.46666666666675)
+[2025-11-01 18:11:36] [INFO] Boss hit! HP: 61, Score: 715
+[2025-11-01 18:11:36] [INFO] Player jumped
+[2025-11-01 18:11:36] [INFO] Player shot bullet at (180.0, 410.66666666666674)
+[2025-11-01 18:11:36] [INFO] Boss hit! HP: 58, Score: 730
+[2025-11-01 18:11:36] [INFO] Boss hit! HP: 55, Score: 745
+[2025-11-01 18:11:37] [INFO] Player shot bullet at (195.0, 421.46666666666675)
+[2025-11-01 18:11:37] [INFO] Player shot bullet at (290.0, 516.6666666666666)
+[2025-11-01 18:11:37] [INFO] Player shot bullet at (380.0, 516.6666666666666)
+[2025-11-01 18:11:37] [INFO] Player shot bullet at (470.0, 516.6666666666666)
+[2025-11-01 18:11:38] [INFO] Player shot bullet at (535.0, 516.6666666666666)
+[2025-11-01 18:11:38] [INFO] Boss hit! HP: 52, Score: 760
+[2025-11-01 18:11:38] [INFO] Player shot bullet at (605.0, 516.6666666666666)
+[2025-11-01 18:11:38] [INFO] Boss hit! HP: 49, Score: 775
+[2025-11-01 18:11:38] [INFO] Boss hit! HP: 46, Score: 790
+[2025-11-01 18:11:38] [INFO] Player shot bullet at (685.0, 516.6666666666666)
+[2025-11-01 18:11:38] [INFO] Boss hit! HP: 43, Score: 805
+[2025-11-01 18:11:38] [INFO] Boss hit! HP: 40, Score: 820
+[2025-11-01 18:11:38] [INFO] Player shot bullet at (610.0, 516.6666666666666)
+[2025-11-01 18:11:39] [INFO] Boss hit! HP: 37, Score: 835
+[2025-11-01 18:11:39] [INFO] Player shot bullet at (540.0, 516.6666666666666)
+[2025-11-01 18:11:39] [INFO] Boss hit! HP: 34, Score: 850
+[2025-11-01 18:11:39] [INFO] Player shot bullet at (620.0, 516.6666666666666)
+[2025-11-01 18:11:39] [INFO] Boss hit! HP: 31, Score: 865
+[2025-11-01 18:11:39] [INFO] Player shot bullet at (705.0, 516.6666666666666)
+[2025-11-01 18:11:39] [INFO] Boss hit! HP: 28, Score: 880
+[2025-11-01 18:11:40] [INFO] Player shot bullet at (775.0, 516.6666666666666)
+[2025-11-01 18:11:40] [INFO] Boss hit! HP: 25, Score: 895
+[2025-11-01 18:11:40] [INFO] Player shot bullet at (850.0, 516.6666666666666)
+[2025-11-01 18:11:40] [INFO] Boss hit! HP: 22, Score: 910
+[2025-11-01 18:11:40] [INFO] Player shot bullet at (850.0, 516.6666666666666)
+[2025-11-01 18:11:40] [INFO] Player shot bullet at (760.0, 516.6666666666666)
+[2025-11-01 18:11:40] [INFO] Boss hit! HP: 19, Score: 925
+[2025-11-01 18:11:41] [INFO] Player shot bullet at (695.0, 516.6666666666666)
+[2025-11-01 18:11:41] [INFO] Boss hit! HP: 16, Score: 940
+[2025-11-01 18:11:41] [INFO] Player shot bullet at (610.0, 516.6666666666666)
+[2025-11-01 18:11:41] [INFO] Boss hit! HP: 13, Score: 955
+[2025-11-01 18:11:41] [INFO] Player shot bullet at (515.0, 516.6666666666666)
+[2025-11-01 18:11:41] [INFO] Player shot bullet at (420.0, 516.6666666666666)
+[2025-11-01 18:11:42] [INFO] Boss hit! HP: 10, Score: 970
+[2025-11-01 18:11:42] [INFO] Boss hit! HP: 7, Score: 985
+[2025-11-01 18:11:43] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 18:11:43] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 18:11:43] [INFO] Player respawned
+[2025-11-01 18:11:43] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:11:44] [INFO] Player shot bullet at (155.0, 516.6666666666666)
+[2025-11-01 18:11:44] [INFO] Player shot bullet at (220.0, 516.6666666666666)
+[2025-11-01 18:11:44] [INFO] Player shot bullet at (320.0, 516.6666666666666)
+[2025-11-01 18:11:45] [INFO] Player shot bullet at (380.0, 516.6666666666666)
+[2025-11-01 18:11:45] [INFO] Player shot bullet at (445.0, 516.6666666666666)
+[2025-11-01 18:11:45] [INFO] Boss hit! HP: 4, Score: 1000
+[2025-11-01 18:11:45] [INFO] Boss hit! HP: 1, Score: 1015
+[2025-11-01 18:11:45] [INFO] Boss hit! HP: 0, Score: 1030
+[2025-11-01 18:11:45] [INFO] Boss defeated! Score: 1030
+[2025-11-01 18:11:45] [INFO] Advanced to stage 3
+[2025-11-01 18:11:45] [INFO] Moving to stage 3
+[2025-11-01 18:11:45] [INFO] Player shot bullet at (55.0, 516.6666666666666)
+[2025-11-01 18:11:46] [INFO] Player shot bullet at (35.0, 516.6666666666666)
+[2025-11-01 18:11:46] [INFO] Player shot bullet at (95.0, 516.6666666666666)
+[2025-11-01 18:11:46] [INFO] Boss hit! HP: 197, Score: 1850
+[2025-11-01 18:11:46] [INFO] Player shot bullet at (185.0, 516.6666666666666)
+[2025-11-01 18:11:46] [INFO] Boss hit! HP: 194, Score: 1870
+[2025-11-01 18:11:46] [INFO] Player shot bullet at (270.0, 516.6666666666666)
+[2025-11-01 18:11:47] [INFO] Boss hit! HP: 191, Score: 1890
+[2025-11-01 18:11:47] [INFO] Boss hit! HP: 188, Score: 1910
+[2025-11-01 18:11:47] [INFO] Player shot bullet at (390.0, 516.6666666666666)
+[2025-11-01 18:11:47] [INFO] Boss hit! HP: 185, Score: 1930
+[2025-11-01 18:11:47] [INFO] Player shot bullet at (440.0, 516.6666666666666)
+[2025-11-01 18:11:47] [INFO] Boss hit! HP: 182, Score: 1950
+[2025-11-01 18:11:47] [INFO] Player shot bullet at (370.0, 516.6666666666666)
+[2025-11-01 18:11:48] [INFO] Player shot bullet at (295.0, 516.6666666666666)
+[2025-11-01 18:11:48] [INFO] Boss hit! HP: 179, Score: 1970
+[2025-11-01 18:11:48] [INFO] Player shot bullet at (220.0, 516.6666666666666)
+[2025-11-01 18:11:48] [INFO] Boss hit! HP: 176, Score: 1990
+[2025-11-01 18:11:48] [INFO] Player shot bullet at (140.0, 516.6666666666666)
+[2025-11-01 18:11:48] [INFO] Boss hit! HP: 173, Score: 2010
+[2025-11-01 18:11:48] [INFO] Player shot bullet at (65.0, 516.6666666666666)
+[2025-11-01 18:11:49] [INFO] Boss hit! HP: 170, Score: 2030
+[2025-11-01 18:11:49] [INFO] Player shot bullet at (135.0, 516.6666666666666)
+[2025-11-01 18:11:49] [INFO] Boss hit! HP: 167, Score: 2050
+[2025-11-01 18:11:49] [INFO] Player shot bullet at (250.0, 516.6666666666666)
+[2025-11-01 18:11:49] [INFO] Boss hit! HP: 164, Score: 2070
+[2025-11-01 18:11:49] [INFO] Player shot bullet at (325.0, 516.6666666666666)
+[2025-11-01 18:11:50] [INFO] Boss hit! HP: 161, Score: 2090
+[2025-11-01 18:11:50] [INFO] Player shot bullet at (410.0, 516.6666666666666)
+[2025-11-01 18:11:50] [INFO] Boss hit! HP: 158, Score: 2110
+[2025-11-01 18:11:50] [INFO] Boss hit! HP: 155, Score: 2130
+[2025-11-01 18:11:50] [INFO] Player shot bullet at (470.0, 516.6666666666666)
+[2025-11-01 18:11:50] [INFO] Boss hit! HP: 152, Score: 2150
+[2025-11-01 18:11:50] [INFO] Player shot bullet at (560.0, 516.6666666666666)
+[2025-11-01 18:11:50] [INFO] Boss hit! HP: 149, Score: 2170
+[2025-11-01 18:11:51] [INFO] Player shot bullet at (650.0, 516.6666666666666)
+[2025-11-01 18:11:51] [INFO] Boss hit! HP: 146, Score: 2190
+[2025-11-01 18:11:51] [INFO] Player shot bullet at (565.0, 516.6666666666666)
+[2025-11-01 18:11:51] [INFO] Boss hit! HP: 143, Score: 2210
+[2025-11-01 18:11:51] [INFO] Player shot bullet at (480.0, 516.6666666666666)
+[2025-11-01 18:11:51] [INFO] Boss hit! HP: 140, Score: 2230
+[2025-11-01 18:11:51] [INFO] Player shot bullet at (390.0, 516.6666666666666)
+[2025-11-01 18:11:52] [INFO] Boss hit! HP: 137, Score: 2250
+[2025-11-01 18:11:52] [INFO] Player shot bullet at (310.0, 516.6666666666666)
+[2025-11-01 18:11:52] [INFO] Player shot bullet at (230.0, 516.6666666666666)
+[2025-11-01 18:11:52] [INFO] Boss hit! HP: 134, Score: 2270
+[2025-11-01 18:11:52] [INFO] Player shot bullet at (150.0, 516.6666666666666)
+[2025-11-01 18:11:52] [INFO] Boss hit! HP: 131, Score: 2290
+[2025-11-01 18:11:52] [INFO] Player shot bullet at (55.0, 516.6666666666666)
+[2025-11-01 18:11:53] [INFO] Boss hit! HP: 128, Score: 2310
+[2025-11-01 18:11:53] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 18:11:53] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 18:11:53] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 18:11:53] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 18:11:54] [INFO] Boss hit! HP: 125, Score: 2330
+[2025-11-01 18:11:54] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 18:11:54] [INFO] Boss hit! HP: 122, Score: 2350
+[2025-11-01 18:11:54] [INFO] Boss hit! HP: 119, Score: 2370
+[2025-11-01 18:11:54] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 18:11:54] [INFO] Boss hit! HP: 116, Score: 2390
+[2025-11-01 18:11:54] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 18:11:55] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 18:11:55] [INFO] Boss hit! HP: 113, Score: 2410
+[2025-11-01 18:11:55] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 18:11:55] [INFO] Player shot bullet at (20.0, 516.6666666666666)
+[2025-11-01 18:11:55] [INFO] Player shot bullet at (20.0, 516.6666666666666)
+[2025-11-01 18:11:56] [INFO] Boss hit! HP: 110, Score: 2430
+[2025-11-01 18:11:56] [INFO] Boss hit! HP: 107, Score: 2450
+[2025-11-01 18:11:56] [INFO] Boss hit! HP: 104, Score: 2470
+[2025-11-01 18:11:58] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 18:11:58] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 18:11:58] [INFO] Player respawned
+[2025-11-01 18:11:58] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:11:59] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 18:11:59] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 18:11:59] [INFO] Out of lives - Game Over
+[2025-11-01 18:11:59] [ERROR] Game Over: No lives remaining
+[2025-11-01 18:11:59] [INFO] Game ended - Won: false, Final Score: 2470
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:14:55
+================================================================================
+[2025-11-01 18:14:55] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:14:55] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:14:55] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:14:55] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:14:55] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:14:55] [INFO] Sound files loaded successfully
+[2025-11-01 18:14:55] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:14:55] [INFO] Initialized 3 stages
+[2025-11-01 18:14:55] [INFO] Game objects initialized
+[2025-11-01 18:14:55] [INFO] Stage setup complete
+[2025-11-01 18:14:55] [INFO] Main menu displayed
+[2025-11-01 18:14:55] [INFO] Preloading game images...
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:14:55] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:14:55] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:14:55] [INFO] Application initialized successfully
+[2025-11-01 18:14:56] [INFO] Starting new game...
+[2025-11-01 18:14:57] [INFO] Initialized 3 stages
+[2025-11-01 18:14:57] [INFO] GameController initialized
+[2025-11-01 18:14:57] [INFO] New game started
+[2025-11-01 18:14:57] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:14:57] [INFO] Game started successfully
+[2025-11-01 18:14:57] [INFO] Player jumped
+[2025-11-01 18:14:58] [INFO] Player jumped
+[2025-11-01 18:14:58] [INFO] Player jumped
+[2025-11-01 18:14:59] [INFO] Player shot bullet at (390.0, 516.6666666666666)
+[2025-11-01 18:15:00] [INFO] Player shot bullet at (470.0, 516.6666666666666)
+[2025-11-01 18:15:00] [INFO] Player shot bullet at (550.0, 516.6666666666666)
+[2025-11-01 18:15:00] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 18:15:00] [INFO] Player shot bullet at (630.0, 516.6666666666666)
+[2025-11-01 18:15:00] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 18:15:00] [INFO] Player shot bullet at (700.0, 516.6666666666666)
+[2025-11-01 18:15:00] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 18:15:01] [INFO] Boss hit! HP: 38, Score: 40
+[2025-11-01 18:15:01] [INFO] Boss hit! HP: 35, Score: 50
+[2025-11-01 18:15:01] [INFO] Player shot bullet at (715.0, 516.6666666666666)
+[2025-11-01 18:15:01] [INFO] Boss hit! HP: 32, Score: 60
+[2025-11-01 18:15:01] [INFO] Player shot bullet at (640.0, 516.6666666666666)
+[2025-11-01 18:15:01] [INFO] Boss hit! HP: 29, Score: 70
+[2025-11-01 18:15:02] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 18:15:02] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 18:15:02] [INFO] Player respawned
+[2025-11-01 18:15:02] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:15:04] [INFO] Player jumped
+[2025-11-01 18:15:05] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 18:15:05] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 18:15:05] [INFO] Player respawned
+[2025-11-01 18:15:05] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:15:06] [INFO] Player jumped
+[2025-11-01 18:15:08] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 18:15:08] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 18:15:08] [INFO] Out of lives - Game Over
+[2025-11-01 18:15:08] [ERROR] Game Over: No lives remaining
+[2025-11-01 18:15:08] [INFO] Game ended - Won: false, Final Score: 70
+[2025-11-01 18:15:09] [INFO] Restart button clicked
+[2025-11-01 18:15:09] [INFO] Game data cleaned up
+[2025-11-01 18:15:09] [INFO] New game started
+[2025-11-01 18:15:09] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:15:10] [INFO] Player jumped
+[2025-11-01 18:15:11] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 18:15:11] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 18:15:11] [INFO] Player respawned
+[2025-11-01 18:15:11] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:15:12] [INFO] Player shot bullet at (260.0, 516.6666666666666)
+[2025-11-01 18:15:12] [INFO] Player shot bullet at (340.0, 516.6666666666666)
+[2025-11-01 18:15:12] [INFO] Player shot bullet at (415.0, 516.6666666666666)
+[2025-11-01 18:15:12] [INFO] Player shot bullet at (485.0, 516.6666666666666)
+[2025-11-01 18:15:12] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:13] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 18:15:13] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 18:15:13] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:13] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 18:15:13] [INFO] Boss hit! HP: 38, Score: 40
+[2025-11-01 18:15:13] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:13] [INFO] Boss hit! HP: 35, Score: 50
+[2025-11-01 18:15:13] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:13] [INFO] Boss hit! HP: 32, Score: 60
+[2025-11-01 18:15:13] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:13] [INFO] Boss hit! HP: 29, Score: 70
+[2025-11-01 18:15:14] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:14] [INFO] Boss hit! HP: 26, Score: 80
+[2025-11-01 18:15:14] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:14] [INFO] Boss hit! HP: 23, Score: 90
+[2025-11-01 18:15:14] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:14] [INFO] Boss hit! HP: 20, Score: 100
+[2025-11-01 18:15:14] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:14] [INFO] Boss hit! HP: 17, Score: 110
+[2025-11-01 18:15:15] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:15] [INFO] Boss hit! HP: 14, Score: 120
+[2025-11-01 18:15:15] [INFO] Player shot bullet at (525.0, 516.6666666666666)
+[2025-11-01 18:15:15] [INFO] Boss hit! HP: 11, Score: 130
+[2025-11-01 18:15:15] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 18:15:15] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 18:15:15] [INFO] Player respawned
+[2025-11-01 18:15:15] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:15:15] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 18:15:15] [INFO] Boss hit! HP: 8, Score: 140
+[2025-11-01 18:15:15] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 18:15:15] [INFO] Boss hit! HP: 5, Score: 150
+[2025-11-01 18:15:15] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 18:15:16] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 18:15:16] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 18:15:16] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 18:15:16] [INFO] Boss hit! HP: 2, Score: 160
+[2025-11-01 18:15:16] [INFO] Boss hit! HP: 0, Score: 170
+[2025-11-01 18:15:16] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 18:15:16] [INFO] Boss defeated! Score: 170
+[2025-11-01 18:15:16] [INFO] Advanced to stage 2
+[2025-11-01 18:15:16] [INFO] Moving to stage 2
+[2025-11-01 18:15:17] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 18:15:17] [INFO] Player shot bullet at (140.0, 516.6666666666666)
+[2025-11-01 18:15:18] [INFO] Boss hit! HP: 67, Score: 685
+[2025-11-01 18:15:18] [INFO] Boss hit! HP: 64, Score: 700
+[2025-11-01 18:15:18] [INFO] Player jumped
+[2025-11-01 18:15:21] [INFO] Player jumped
+[2025-11-01 18:15:21] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 18:15:21] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 18:15:21] [INFO] Out of lives - Game Over
+[2025-11-01 18:15:21] [ERROR] Game Over: No lives remaining
+[2025-11-01 18:15:21] [INFO] Game ended - Won: false, Final Score: 700
+[2025-11-01 18:15:27] [INFO] Restart button clicked
+[2025-11-01 18:15:27] [INFO] Game data cleaned up
+[2025-11-01 18:15:27] [INFO] New game started
+[2025-11-01 18:15:27] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:15:28] [INFO] Player shot bullet at (160.0, 516.6666666666666)
+[2025-11-01 18:15:29] [INFO] Player shot bullet at (190.0, 516.6666666666666)
+[2025-11-01 18:15:29] [INFO] Player shot bullet at (235.0, 516.6666666666666)
+[2025-11-01 18:15:29] [INFO] Player jumped
+[2025-11-01 18:15:29] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 18:15:30] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 18:15:30] [INFO] Player shot bullet at (245.0, 516.6666666666666)
+[2025-11-01 18:15:30] [INFO] Player shot bullet at (245.0, 516.6666666666666)
+[2025-11-01 18:15:30] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 18:15:31] [INFO] Boss hit! HP: 38, Score: 40
+[2025-11-01 18:15:31] [INFO] Boss hit! HP: 35, Score: 50
+[2025-11-01 18:15:31] [INFO] Player jumped
+[2025-11-01 18:15:31] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 18:15:31] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 18:15:31] [INFO] Player respawned
+[2025-11-01 18:15:31] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:15:33] [INFO] Player jumped
+[2025-11-01 18:15:34] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 18:15:34] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 18:15:34] [INFO] Player respawned
+[2025-11-01 18:15:34] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:15:34] [INFO] Player jumped
+[2025-11-01 18:15:36] [INFO] Player shot bullet at (410.0, 516.6666666666666)
+[2025-11-01 18:15:36] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:36] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:36] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:36] [INFO] Boss hit! HP: 32, Score: 60
+[2025-11-01 18:15:36] [INFO] Boss hit! HP: 29, Score: 70
+[2025-11-01 18:15:37] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:37] [INFO] Boss hit! HP: 26, Score: 80
+[2025-11-01 18:15:37] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:37] [INFO] Boss hit! HP: 23, Score: 90
+[2025-11-01 18:15:37] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:37] [INFO] Boss hit! HP: 20, Score: 100
+[2025-11-01 18:15:37] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:37] [INFO] Boss hit! HP: 17, Score: 110
+[2025-11-01 18:15:38] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:38] [INFO] Boss hit! HP: 14, Score: 120
+[2025-11-01 18:15:38] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:38] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:38] [INFO] Boss hit! HP: 11, Score: 130
+[2025-11-01 18:15:38] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:38] [INFO] Boss hit! HP: 8, Score: 140
+[2025-11-01 18:15:38] [INFO] Player shot bullet at (430.0, 516.6666666666666)
+[2025-11-01 18:15:38] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 18:15:38] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 18:15:38] [INFO] Out of lives - Game Over
+[2025-11-01 18:15:38] [ERROR] Game Over: No lives remaining
+[2025-11-01 18:15:38] [INFO] Game ended - Won: false, Final Score: 140
+[2025-11-01 18:16:07] [INFO] Main menu button clicked
+[2025-11-01 18:16:07] [INFO] Game data cleaned up
+[2025-11-01 18:16:07] [WARNING] Main menu not implemented yet
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:19:31
+================================================================================
+[2025-11-01 18:19:31] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:19:31] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:19:31] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:19:31] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:19:31] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:19:31] [INFO] Sound files loaded successfully
+[2025-11-01 18:19:31] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:19:31] [INFO] Initialized 3 stages
+[2025-11-01 18:19:31] [INFO] Game objects initialized
+[2025-11-01 18:19:31] [INFO] Stage setup complete
+[2025-11-01 18:19:31] [INFO] Main menu displayed
+[2025-11-01 18:19:31] [INFO] Preloading game images...
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:19:31] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:19:31] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:19:31] [INFO] Application initialized successfully
+[2025-11-01 18:19:32] [INFO] Starting new game...
+[2025-11-01 18:19:32] [INFO] Initialized 3 stages
+[2025-11-01 18:19:32] [INFO] GameController initialized
+[2025-11-01 18:19:32] [INFO] New game started
+[2025-11-01 18:19:32] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:19:32] [INFO] Game started successfully
+[2025-11-01 18:19:33] [INFO] Player jumped
+[2025-11-01 18:19:34] [INFO] Player jumped
+[2025-11-01 18:19:34] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 18:19:34] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 18:19:34] [INFO] Player respawned
+[2025-11-01 18:19:34] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:19:34] [INFO] Player jumped
+[2025-11-01 18:19:35] [INFO] Player jumped
+[2025-11-01 18:19:36] [INFO] Player jumped
+[2025-11-01 18:19:36] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 18:19:36] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 18:19:36] [INFO] Player respawned
+[2025-11-01 18:19:36] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:19:36] [INFO] Player jumped
+[2025-11-01 18:19:37] [INFO] Player jumped
+[2025-11-01 18:19:37] [INFO] Player jumped
+[2025-11-01 18:19:38] [INFO] Player jumped
+[2025-11-01 18:19:38] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 18:19:38] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 18:19:38] [INFO] Out of lives - Game Over
+[2025-11-01 18:19:38] [ERROR] Game Over: No lives remaining
+[2025-11-01 18:19:38] [INFO] Game ended - Won: false, Final Score: 0
+[2025-11-01 18:19:41] [INFO] Exiting game...
+[2025-11-01 18:19:41] [INFO] Game stopped
+[2025-11-01 18:19:41] [INFO] Sound manager cleaned up
+[2025-11-01 18:19:41] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 18:19:41
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:21:23
+================================================================================
+[2025-11-01 18:21:23] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:21:23] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:21:23] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:21:23] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:21:23] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:21:23] [INFO] Sound files loaded successfully
+[2025-11-01 18:21:23] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:21:23] [INFO] Initialized 3 stages
+[2025-11-01 18:21:23] [INFO] Game objects initialized
+[2025-11-01 18:21:23] [INFO] Stage setup complete
+[2025-11-01 18:21:23] [INFO] Main menu displayed
+[2025-11-01 18:21:23] [INFO] Preloading game images...
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:21:23] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:21:23] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:21:23] [INFO] Application initialized successfully
+[2025-11-01 18:21:26] [INFO] Starting new game...
+[2025-11-01 18:21:26] [INFO] Initialized 3 stages
+[2025-11-01 18:21:26] [INFO] GameController initialized
+[2025-11-01 18:21:26] [INFO] New game started
+[2025-11-01 18:21:26] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:21:26] [INFO] Game started successfully
+[2025-11-01 18:21:26] [INFO] Player jumped
+[2025-11-01 18:21:27] [INFO] Player shot bullet at (235.0, 516.6666666666666)
+[2025-11-01 18:21:27] [INFO] Player shot bullet at (315.0, 516.6666666666666)
+[2025-11-01 18:21:28] [INFO] Player shot bullet at (390.0, 516.6666666666666)
+[2025-11-01 18:21:28] [INFO] Player jumped
+[2025-11-01 18:21:28] [INFO] Player shot bullet at (455.0, 502.4666666666667)
+[2025-11-01 18:21:28] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 18:21:28] [INFO] Player shot bullet at (455.0, 383.66666666666674)
+[2025-11-01 18:21:28] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 18:21:28] [INFO] Player shot bullet at (475.0, 448.46666666666675)
+[2025-11-01 18:21:28] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 18:21:28] [INFO] Boss hit! HP: 38, Score: 40
+[2025-11-01 18:21:29] [INFO] Boss hit! HP: 35, Score: 50
+[2025-11-01 18:21:29] [INFO] Boss hit! HP: 32, Score: 60
+[2025-11-01 18:21:29] [INFO] Player jumped
+[2025-11-01 18:21:31] [INFO] Player jumped
+[2025-11-01 18:21:37] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 18:21:37] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 18:21:37] [INFO] Player respawned
+[2025-11-01 18:21:37] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:21:39] [INFO] Player jumped
+[2025-11-01 18:21:40] [INFO] Player jumped
+[2025-11-01 18:21:42] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 18:21:42] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 18:21:42] [INFO] Player respawned
+[2025-11-01 18:21:42] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:21:44] [INFO] Player jumped
+[2025-11-01 18:21:45] [INFO] Player jumped
+[2025-11-01 18:21:47] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 18:21:47] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 18:21:47] [INFO] Out of lives - Game Over
+[2025-11-01 18:21:47] [ERROR] Game Over: No lives remaining
+[2025-11-01 18:21:47] [INFO] Game ended - Won: false, Final Score: 60
+[2025-11-01 18:21:48] [INFO] Exit button clicked - Closing application
+[2025-11-01 18:21:48] [INFO] Game data cleaned up
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:21:59
+================================================================================
+[2025-11-01 18:21:59] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:21:59] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:21:59] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:21:59] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:21:59] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:21:59] [INFO] Sound files loaded successfully
+[2025-11-01 18:21:59] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:21:59] [INFO] Initialized 3 stages
+[2025-11-01 18:22:00] [INFO] Game objects initialized
+[2025-11-01 18:22:00] [INFO] Stage setup complete
+[2025-11-01 18:22:00] [INFO] Main menu displayed
+[2025-11-01 18:22:00] [INFO] Preloading game images...
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:22:00] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:22:00] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:22:00] [INFO] Application initialized successfully
+[2025-11-01 18:22:01] [INFO] Exiting game...
+[2025-11-01 18:22:01] [INFO] Sound manager cleaned up
+[2025-11-01 18:22:01] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 18:22:01
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:23:39
+================================================================================
+[2025-11-01 18:23:39] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:23:39] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:23:39] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:23:39] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:23:39] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:23:39] [INFO] Sound files loaded successfully
+[2025-11-01 18:23:39] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:23:39] [INFO] Initialized 3 stages
+[2025-11-01 18:23:39] [INFO] Game objects initialized
+[2025-11-01 18:23:39] [INFO] Stage setup complete
+[2025-11-01 18:23:39] [INFO] Main menu displayed
+[2025-11-01 18:23:39] [INFO] Preloading game images...
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:23:39] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:23:39] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:23:39] [INFO] Application initialized successfully
+[2025-11-01 18:23:40] [INFO] Starting new game...
+[2025-11-01 18:23:40] [INFO] Initialized 3 stages
+[2025-11-01 18:23:40] [INFO] GameController initialized
+[2025-11-01 18:23:40] [INFO] New game started
+[2025-11-01 18:23:40] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:23:40] [INFO] Game started successfully
+[2025-11-01 18:23:42] [INFO] Player jumped
+[2025-11-01 18:23:43] [INFO] Player jumped
+[2025-11-01 18:23:43] [INFO] Player jumped
+[2025-11-01 18:23:44] [INFO] Player jumped
+[2025-11-01 18:23:45] [INFO] Player jumped
+[2025-11-01 18:23:46] [INFO] Player jumped
+[2025-11-01 18:26:36] [INFO] Player jumped
+[2025-11-01 18:26:36] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 18:26:36] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 18:26:36] [INFO] Player respawned
+[2025-11-01 18:26:36] [ERROR] Unexpected error in game loop: null
+[2025-11-01 18:26:36] [INFO] Player jumped
+[2025-11-01 18:26:37] [INFO] Player jumped
+[2025-11-01 18:26:38] [INFO] Player jumped
+[2025-11-01 18:26:39] [INFO] Player jumped
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:29:59
+================================================================================
+[2025-11-01 18:29:59] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:29:59] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:29:59] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:29:59] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:29:59] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:29:59] [INFO] Sound files loaded successfully
+[2025-11-01 18:29:59] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:29:59] [INFO] Initialized 3 stages
+[2025-11-01 18:29:59] [INFO] Game objects initialized
+[2025-11-01 18:29:59] [INFO] Stage setup complete
+[2025-11-01 18:29:59] [INFO] Main menu displayed
+[2025-11-01 18:29:59] [INFO] Preloading game images...
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:29:59] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:29:59] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:29:59] [INFO] Application initialized successfully
+[2025-11-01 18:30:01] [INFO] Starting new game...
+[2025-11-01 18:30:01] [INFO] Initialized 3 stages
+[2025-11-01 18:30:01] [INFO] GameController initialized
+[2025-11-01 18:30:01] [INFO] New game started
+[2025-11-01 18:30:01] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:30:01] [INFO] Game started successfully
+[2025-11-01 18:30:02] [INFO] Player jumped
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:32:33
+================================================================================
+[2025-11-01 18:32:33] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:32:33] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:32:33] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:32:33] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:32:33] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:32:33] [INFO] Sound files loaded successfully
+[2025-11-01 18:32:33] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:32:33] [INFO] Initialized 3 stages
+[2025-11-01 18:32:34] [INFO] Game objects initialized
+[2025-11-01 18:32:34] [INFO] Stage setup complete
+[2025-11-01 18:32:34] [INFO] Main menu displayed
+[2025-11-01 18:32:34] [INFO] Preloading game images...
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:32:34] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:32:34] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:32:34] [INFO] Application initialized successfully
+[2025-11-01 18:32:35] [INFO] Starting new game...
+[2025-11-01 18:32:35] [INFO] Initialized 3 stages
+[2025-11-01 18:32:35] [INFO] GameController initialized
+[2025-11-01 18:32:35] [INFO] New game started
+[2025-11-01 18:32:35] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:32:35] [INFO] Game started successfully
+[2025-11-01 18:32:37] [INFO] Player jumped
+[2025-11-01 18:32:37] [INFO] Player jumped
+[2025-11-01 18:32:38] [INFO] Player jumped
+[2025-11-01 18:32:39] [INFO] Player jumped
+[2025-11-01 18:32:39] [INFO] Player jumped
+[2025-11-01 18:32:40] [INFO] Player jumped
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:35:43
+================================================================================
+[2025-11-01 18:35:43] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:35:43] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:35:43] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:35:43] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:35:43] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:35:43] [INFO] Sound files loaded successfully
+[2025-11-01 18:35:43] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:35:43] [INFO] Initialized 3 stages
+[2025-11-01 18:35:43] [INFO] Game objects initialized
+[2025-11-01 18:35:43] [INFO] Stage setup complete
+[2025-11-01 18:35:43] [INFO] Main menu displayed
+[2025-11-01 18:35:43] [INFO] Preloading game images...
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:35:43] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:35:43] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:35:43] [INFO] Application initialized successfully
+[2025-11-01 18:35:47] [INFO] Starting new game...
+[2025-11-01 18:35:47] [INFO] Initialized 3 stages
+[2025-11-01 18:35:47] [INFO] GameController initialized
+[2025-11-01 18:35:47] [INFO] New game started
+[2025-11-01 18:35:47] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:35:47] [INFO] Game started successfully
+[2025-11-01 18:35:48] [INFO] Player jumped
+[2025-11-01 18:35:48] [INFO] Player jumped
+[2025-11-01 18:35:49] [INFO] Player jumped
+[2025-11-01 18:35:50] [INFO] Player jumped
+[2025-11-01 18:35:50] [INFO] Player jumped
+[2025-11-01 18:35:51] [INFO] Player jumped
+[2025-11-01 18:35:51] [INFO] Player jumped
+[2025-11-01 18:35:52] [INFO] Player jumped
+[2025-11-01 18:35:53] [INFO] Player jumped
+[2025-11-01 18:35:55] [INFO] Player jumped
+[2025-11-01 18:35:56] [INFO] Player jumped
+[2025-11-01 18:36:01] [INFO] Player jumped
+[2025-11-01 18:36:03] [INFO] Player jumped
+[2025-11-01 18:36:04] [INFO] Player shot bullet at (1009.0, 516.6666666666666)
+[2025-11-01 18:36:04] [INFO] Player shot bullet at (1009.0, 516.6666666666666)
+[2025-11-01 18:36:04] [INFO] Player shot bullet at (1009.0, 516.6666666666666)
+[2025-11-01 18:36:05] [INFO] Player shot bullet at (1009.0, 516.6666666666666)
+[2025-11-01 18:36:05] [INFO] Player shot bullet at (1004.0, 516.6666666666666)
+[2025-11-01 18:36:05] [INFO] Player shot bullet at (1004.0, 516.6666666666666)
+[2025-11-01 18:36:06] [INFO] Player shot bullet at (884.0, 516.6666666666666)
+[2025-11-01 18:36:07] [INFO] Player jumped
+[2025-11-01 18:37:04] [INFO] Player jumped
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:38:38
+================================================================================
+[2025-11-01 18:38:38] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:38:38] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:38:38] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:38:38] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:38:38] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:38:38] [INFO] Sound files loaded successfully
+[2025-11-01 18:38:38] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:38:38] [INFO] Initialized 3 stages
+[2025-11-01 18:38:38] [INFO] Game objects initialized
+[2025-11-01 18:38:38] [INFO] Stage setup complete
+[2025-11-01 18:38:38] [INFO] Main menu displayed
+[2025-11-01 18:38:38] [INFO] Preloading game images...
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:38:38] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:38:38] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:38:38] [INFO] Application initialized successfully
+[2025-11-01 18:38:40] [INFO] Starting new game...
+[2025-11-01 18:38:40] [INFO] Initialized 3 stages
+[2025-11-01 18:38:40] [INFO] GameController initialized
+[2025-11-01 18:38:40] [INFO] New game started
+[2025-11-01 18:38:40] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:38:40] [INFO] Game started successfully
+[2025-11-01 18:38:41] [INFO] Player jumped
+[2025-11-01 18:38:41] [INFO] Player jumped
+[2025-11-01 18:38:43] [INFO] Exiting game...
+[2025-11-01 18:38:43] [INFO] Game stopped
+[2025-11-01 18:38:43] [INFO] Sound manager cleaned up
+[2025-11-01 18:38:43] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 18:38:43
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:39:01
+================================================================================
+[2025-11-01 18:39:01] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:39:01] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:39:01] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:39:01] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:39:01] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:39:01] [INFO] Sound files loaded successfully
+[2025-11-01 18:39:01] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:39:01] [INFO] Initialized 3 stages
+[2025-11-01 18:39:02] [INFO] Game objects initialized
+[2025-11-01 18:39:02] [INFO] Stage setup complete
+[2025-11-01 18:39:02] [INFO] Main menu displayed
+[2025-11-01 18:39:02] [INFO] Preloading game images...
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:39:02] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:39:02] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:39:02] [INFO] Application initialized successfully
+[2025-11-01 18:39:03] [INFO] Starting new game...
+[2025-11-01 18:39:03] [INFO] Initialized 3 stages
+[2025-11-01 18:39:03] [INFO] GameController initialized
+[2025-11-01 18:39:03] [INFO] New game started
+[2025-11-01 18:39:03] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:39:03] [INFO] Game started successfully
+[2025-11-01 18:39:04] [INFO] Player jumped
+[2025-11-01 18:40:14] [INFO] Player jumped
+[2025-11-01 18:40:15] [INFO] Player jumped
+[2025-11-01 18:40:15] [INFO] Player jumped
+[2025-11-01 18:40:16] [INFO] Player jumped
+[2025-11-01 18:40:17] [INFO] Player jumped
+[2025-11-01 18:40:18] [INFO] Player jumped
+[2025-11-01 18:40:18] [INFO] Player jumped
+[2025-11-01 18:40:20] [INFO] Player jumped
+[2025-11-01 18:41:26] [INFO] Exiting game...
+[2025-11-01 18:41:26] [INFO] Game stopped
+[2025-11-01 18:41:26] [INFO] Sound manager cleaned up
+[2025-11-01 18:41:26] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 18:41:26
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:42:49
+================================================================================
+[2025-11-01 18:42:49] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:42:49] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:42:49] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:42:49] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:42:49] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:42:49] [INFO] Sound files loaded successfully
+[2025-11-01 18:42:49] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:42:49] [INFO] Initialized 3 stages
+[2025-11-01 18:42:49] [INFO] Game objects initialized
+[2025-11-01 18:42:49] [INFO] Stage setup complete
+[2025-11-01 18:42:49] [INFO] Main menu displayed
+[2025-11-01 18:42:49] [INFO] Preloading game images...
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:42:49] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:42:49] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:42:49] [INFO] Application initialized successfully
+[2025-11-01 18:42:51] [INFO] Starting new game...
+[2025-11-01 18:42:51] [INFO] Initialized 3 stages
+[2025-11-01 18:42:51] [INFO] GameController initialized
+[2025-11-01 18:42:51] [INFO] New game started
+[2025-11-01 18:42:51] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:42:51] [INFO] Game started successfully
+[2025-11-01 18:42:52] [INFO] Player jumped
+[2025-11-01 18:42:53] [INFO] Player jumped
+[2025-11-01 18:42:53] [INFO] Player jumped
+[2025-11-01 18:42:54] [INFO] Player jumped
+[2025-11-01 18:42:55] [INFO] Player jumped
+[2025-11-01 18:42:56] [INFO] Player jumped
+[2025-11-01 18:42:56] [INFO] Player jumped
+[2025-11-01 18:42:57] [INFO] Player jumped
+[2025-11-01 18:42:58] [INFO] Player jumped
+[2025-11-01 18:42:58] [INFO] Player jumped
+[2025-11-01 18:43:00] [INFO] Exiting game...
+[2025-11-01 18:43:00] [INFO] Game stopped
+[2025-11-01 18:43:00] [INFO] Sound manager cleaned up
+[2025-11-01 18:43:00] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 18:43:00
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:43:32
+================================================================================
+[2025-11-01 18:43:32] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:43:32] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:43:32] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:43:32] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:43:32] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:43:32] [INFO] Sound files loaded successfully
+[2025-11-01 18:43:32] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:43:32] [INFO] Initialized 3 stages
+[2025-11-01 18:43:32] [INFO] Game objects initialized
+[2025-11-01 18:43:32] [INFO] Stage setup complete
+[2025-11-01 18:43:32] [INFO] Main menu displayed
+[2025-11-01 18:43:32] [INFO] Preloading game images...
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:43:32] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:43:32] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:43:32] [INFO] Application initialized successfully
+[2025-11-01 18:43:35] [INFO] Starting new game...
+[2025-11-01 18:43:35] [INFO] Initialized 3 stages
+[2025-11-01 18:43:35] [INFO] GameController initialized
+[2025-11-01 18:43:35] [INFO] New game started
+[2025-11-01 18:43:35] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:43:35] [INFO] Game started successfully
+[2025-11-01 18:43:36] [INFO] Player jumped
+[2025-11-01 18:43:37] [INFO] Player jumped
+[2025-11-01 18:43:37] [INFO] Player jumped
+[2025-11-01 18:43:38] [INFO] Player jumped
+[2025-11-01 18:43:39] [INFO] Player jumped
+[2025-11-01 18:43:39] [INFO] Player jumped
+[2025-11-01 18:43:42] [INFO] Exiting game...
+[2025-11-01 18:43:42] [INFO] Game stopped
+[2025-11-01 18:43:42] [INFO] Sound manager cleaned up
+[2025-11-01 18:43:42] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 18:43:42
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:46:27
+================================================================================
+[2025-11-01 18:46:27] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:46:27] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:46:27] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:46:27] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:46:27] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:46:27] [INFO] Sound files loaded successfully
+[2025-11-01 18:46:27] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:46:27] [INFO] Initialized 3 stages
+[2025-11-01 18:46:27] [INFO] Game objects initialized
+[2025-11-01 18:46:27] [INFO] Stage setup complete
+[2025-11-01 18:46:27] [INFO] Main menu displayed
+[2025-11-01 18:46:27] [INFO] Preloading game images...
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:46:27] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:46:27] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:46:27] [INFO] Application initialized successfully
+[2025-11-01 18:46:28] [INFO] Starting new game...
+[2025-11-01 18:46:28] [INFO] Initialized 3 stages
+[2025-11-01 18:46:28] [INFO] GameController initialized
+[2025-11-01 18:46:28] [INFO] New game started
+[2025-11-01 18:46:28] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:46:28] [INFO] Game started successfully
+[2025-11-01 18:46:38] [INFO] Exiting game...
+[2025-11-01 18:46:38] [INFO] Game stopped
+[2025-11-01 18:46:38] [INFO] Sound manager cleaned up
+[2025-11-01 18:46:38] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 18:46:38
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 18:58:46
+================================================================================
+[2025-11-01 18:58:46] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 18:58:46] [WARNING] Sound file not found: explode.wav
+[2025-11-01 18:58:46] [WARNING] Sound file not found: die.wav
+[2025-11-01 18:58:46] [WARNING] Sound file not found: jump.wav
+[2025-11-01 18:58:46] [WARNING] Sound file not found: hit.wav
+[2025-11-01 18:58:46] [INFO] Sound files loaded successfully
+[2025-11-01 18:58:46] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 18:58:46] [INFO] Initialized 3 stages
+[2025-11-01 18:58:46] [INFO] Game objects initialized
+[2025-11-01 18:58:47] [INFO] Stage setup complete
+[2025-11-01 18:58:47] [INFO] Main menu displayed
+[2025-11-01 18:58:47] [INFO] Preloading game images...
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 18:58:47] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 18:58:47] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 18:58:47] [INFO] Application initialized successfully
+[2025-11-01 18:58:48] [INFO] Starting new game...
+[2025-11-01 18:58:48] [INFO] Initialized 3 stages
+[2025-11-01 18:58:48] [INFO] GameController initialized
+[2025-11-01 18:58:48] [INFO] New game started
+[2025-11-01 18:58:48] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 18:58:48] [INFO] Game started successfully
+[2025-11-01 18:58:49] [INFO] Player jumped
+[2025-11-01 18:58:50] [INFO] Player jumped
+[2025-11-01 18:58:53] [INFO] Player jumped
+[2025-11-01 18:58:54] [INFO] Player jumped
+[2025-11-01 18:58:55] [INFO] Player jumped
+[2025-11-01 19:01:09] [INFO] Player jumped
+[2025-11-01 19:01:09] [INFO] Player jumped
+[2025-11-01 19:01:10] [INFO] Player jumped
+[2025-11-01 19:01:11] [INFO] Player jumped
+[2025-11-01 19:01:12] [INFO] Player jumped
+[2025-11-01 19:01:13] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:13] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:13] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:13] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:14] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:14] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:14] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:14] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:15] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:15] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:15] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+[2025-11-01 19:01:15] [INFO] Player shot bullet at (929.0, 516.6666666666666)
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 19:25:14
+================================================================================
+[2025-11-01 19:25:14] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 19:25:14] [WARNING] Sound file not found: explode.wav
+[2025-11-01 19:25:14] [WARNING] Sound file not found: die.wav
+[2025-11-01 19:25:14] [WARNING] Sound file not found: jump.wav
+[2025-11-01 19:25:14] [WARNING] Sound file not found: hit.wav
+[2025-11-01 19:25:14] [INFO] Sound files loaded successfully
+[2025-11-01 19:25:14] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 19:25:14] [INFO] Initialized 3 stages
+[2025-11-01 19:25:14] [INFO] Game objects initialized
+[2025-11-01 19:25:14] [INFO] Stage setup complete
+[2025-11-01 19:25:14] [INFO] Main menu displayed
+[2025-11-01 19:25:14] [INFO] Preloading game images...
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 19:25:14] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 19:25:14] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 19:25:14] [INFO] Application initialized successfully
+[2025-11-01 19:25:26] [INFO] Starting new game...
+[2025-11-01 19:25:26] [INFO] Initialized 3 stages
+[2025-11-01 19:25:26] [INFO] GameController initialized
+[2025-11-01 19:25:26] [INFO] New game started
+[2025-11-01 19:25:26] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 19:25:26] [INFO] Game started successfully
+[2025-11-01 19:25:27] [INFO] Player jumped
+[2025-11-01 19:25:28] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 19:25:28] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 19:25:28] [INFO] Player respawned
+[2025-11-01 19:25:28] [ERROR] Unexpected error in game loop: null
+[2025-11-01 19:25:28] [INFO] Player jumped
+[2025-11-01 19:25:39] [INFO] Player shot bullet at (504.0, 516.6666666666666)
+[2025-11-01 19:25:39] [INFO] Player shot bullet at (564.0, 516.6666666666666)
+[2025-11-01 19:25:39] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 19:25:39] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 19:25:39] [INFO] Player shot bullet at (579.0, 516.6666666666666)
+[2025-11-01 19:25:39] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 19:25:39] [INFO] Player shot bullet at (499.0, 516.6666666666666)
+[2025-11-01 19:25:39] [INFO] Boss hit! HP: 38, Score: 40
+[2025-11-01 19:25:39] [INFO] Player shot bullet at (419.0, 516.6666666666666)
+[2025-11-01 19:25:40] [INFO] Player shot bullet at (499.0, 516.6666666666666)
+[2025-11-01 19:25:40] [INFO] Boss hit! HP: 35, Score: 50
+[2025-11-01 19:25:40] [INFO] Boss hit! HP: 32, Score: 60
+[2025-11-01 19:25:40] [INFO] Player shot bullet at (584.0, 516.6666666666666)
+[2025-11-01 19:25:40] [INFO] Boss hit! HP: 29, Score: 70
+[2025-11-01 19:25:40] [INFO] Player shot bullet at (664.0, 516.6666666666666)
+[2025-11-01 19:25:40] [INFO] Boss hit! HP: 26, Score: 80
+[2025-11-01 19:25:41] [INFO] Player shot bullet at (739.0, 516.6666666666666)
+[2025-11-01 19:25:41] [INFO] Boss hit! HP: 23, Score: 90
+[2025-11-01 19:25:41] [INFO] Player shot bullet at (819.0, 516.6666666666666)
+[2025-11-01 19:25:41] [INFO] Boss hit! HP: 20, Score: 100
+[2025-11-01 19:25:41] [INFO] Player shot bullet at (889.0, 516.6666666666666)
+[2025-11-01 19:25:41] [INFO] Boss hit! HP: 17, Score: 110
+[2025-11-01 19:25:41] [INFO] Player shot bullet at (804.0, 516.6666666666666)
+[2025-11-01 19:25:41] [INFO] Boss hit! HP: 14, Score: 120
+[2025-11-01 19:25:42] [INFO] Player shot bullet at (719.0, 516.6666666666666)
+[2025-11-01 19:25:42] [INFO] Boss hit! HP: 11, Score: 130
+[2025-11-01 19:25:42] [INFO] Player shot bullet at (629.0, 516.6666666666666)
+[2025-11-01 19:25:42] [INFO] Boss hit! HP: 8, Score: 140
+[2025-11-01 19:25:42] [INFO] Player shot bullet at (539.0, 516.6666666666666)
+[2025-11-01 19:25:42] [INFO] Boss hit! HP: 5, Score: 150
+[2025-11-01 19:25:43] [INFO] Player shot bullet at (504.0, 516.6666666666666)
+[2025-11-01 19:25:43] [INFO] Boss hit! HP: 2, Score: 160
+[2025-11-01 19:25:43] [INFO] Player shot bullet at (619.0, 516.6666666666666)
+[2025-11-01 19:25:43] [INFO] Boss hit! HP: 0, Score: 170
+[2025-11-01 19:25:43] [INFO] Boss defeated! Score: 170
+[2025-11-01 19:25:43] [INFO] Advanced to stage 2
+[2025-11-01 19:25:43] [INFO] Moving to stage 2
+[2025-11-01 19:25:43] [INFO] Player shot bullet at (220.0, 516.6666666666666)
+[2025-11-01 19:25:44] [INFO] Player shot bullet at (220.0, 516.6666666666666)
+[2025-11-01 19:25:44] [INFO] Player shot bullet at (285.0, 516.6666666666666)
+[2025-11-01 19:25:44] [INFO] Player shot bullet at (385.0, 516.6666666666666)
+[2025-11-01 19:25:44] [INFO] Player shot bullet at (445.0, 516.6666666666666)
+[2025-11-01 19:25:44] [INFO] Boss hit! HP: 67, Score: 685
+[2025-11-01 19:25:45] [INFO] Boss hit! HP: 64, Score: 700
+[2025-11-01 19:25:45] [INFO] Player shot bullet at (535.0, 516.6666666666666)
+[2025-11-01 19:25:45] [INFO] Boss hit! HP: 61, Score: 715
+[2025-11-01 19:25:45] [INFO] Boss hit! HP: 58, Score: 730
+[2025-11-01 19:25:45] [INFO] Player shot bullet at (595.0, 516.6666666666666)
+[2025-11-01 19:25:45] [INFO] Boss hit! HP: 55, Score: 745
+[2025-11-01 19:25:45] [INFO] Player shot bullet at (680.0, 516.6666666666666)
+[2025-11-01 19:25:45] [INFO] Boss hit! HP: 52, Score: 760
+[2025-11-01 19:25:45] [INFO] Player shot bullet at (740.0, 516.6666666666666)
+[2025-11-01 19:25:46] [INFO] Boss hit! HP: 49, Score: 775
+[2025-11-01 19:25:46] [INFO] Player shot bullet at (825.0, 516.6666666666666)
+[2025-11-01 19:25:46] [INFO] Boss hit! HP: 46, Score: 790
+[2025-11-01 19:25:46] [INFO] Player shot bullet at (885.0, 516.6666666666666)
+[2025-11-01 19:25:46] [INFO] Boss hit! HP: 43, Score: 805
+[2025-11-01 19:25:46] [INFO] Player shot bullet at (965.0, 516.6666666666666)
+[2025-11-01 19:25:46] [INFO] Boss hit! HP: 40, Score: 820
+[2025-11-01 19:25:47] [INFO] Player shot bullet at (970.0, 516.6666666666666)
+[2025-11-01 19:25:47] [INFO] Player shot bullet at (920.0, 516.6666666666666)
+[2025-11-01 19:25:47] [INFO] Boss hit! HP: 37, Score: 835
+[2025-11-01 19:25:47] [INFO] Player shot bullet at (840.0, 516.6666666666666)
+[2025-11-01 19:25:47] [INFO] Boss hit! HP: 34, Score: 850
+[2025-11-01 19:25:47] [INFO] Boss hit! HP: 31, Score: 865
+[2025-11-01 19:25:47] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 19:25:47] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 19:25:47] [INFO] Player respawned
+[2025-11-01 19:25:47] [ERROR] Unexpected error in game loop: null
+[2025-11-01 19:25:47] [INFO] Player shot bullet at (215.0, 516.6666666666666)
+[2025-11-01 19:25:47] [INFO] Boss hit! HP: 28, Score: 880
+[2025-11-01 19:25:48] [INFO] Player shot bullet at (125.0, 516.6666666666666)
+[2025-11-01 19:25:48] [INFO] Player shot bullet at (20.0, 516.6666666666666)
+[2025-11-01 19:25:48] [INFO] Boss hit! HP: 25, Score: 895
+[2025-11-01 19:25:48] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 19:25:48] [INFO] Boss hit! HP: 22, Score: 910
+[2025-11-01 19:25:49] [INFO] Player shot bullet at (115.0, 516.6666666666666)
+[2025-11-01 19:25:49] [INFO] Player shot bullet at (175.0, 516.6666666666666)
+[2025-11-01 19:25:49] [INFO] Boss hit! HP: 19, Score: 925
+[2025-11-01 19:25:49] [INFO] Player shot bullet at (255.0, 516.6666666666666)
+[2025-11-01 19:25:49] [INFO] Player shot bullet at (315.0, 516.6666666666666)
+[2025-11-01 19:25:49] [INFO] Boss hit! HP: 16, Score: 940
+[2025-11-01 19:25:49] [INFO] Player shot bullet at (380.0, 516.6666666666666)
+[2025-11-01 19:25:50] [INFO] Boss hit! HP: 13, Score: 955
+[2025-11-01 19:25:50] [INFO] Boss hit! HP: 10, Score: 970
+[2025-11-01 19:25:50] [INFO] Player shot bullet at (450.0, 516.6666666666666)
+[2025-11-01 19:25:50] [INFO] Boss hit! HP: 7, Score: 985
+[2025-11-01 19:25:50] [INFO] Player shot bullet at (515.0, 516.6666666666666)
+[2025-11-01 19:25:50] [INFO] Boss hit! HP: 4, Score: 1000
+[2025-11-01 19:25:50] [INFO] Player shot bullet at (580.0, 516.6666666666666)
+[2025-11-01 19:25:50] [INFO] Boss hit! HP: 1, Score: 1015
+[2025-11-01 19:25:50] [INFO] Player shot bullet at (650.0, 516.6666666666666)
+[2025-11-01 19:25:50] [INFO] Boss hit! HP: 0, Score: 1030
+[2025-11-01 19:25:50] [INFO] Boss defeated! Score: 1030
+[2025-11-01 19:25:50] [INFO] Advanced to stage 3
+[2025-11-01 19:25:50] [INFO] Moving to stage 3
+[2025-11-01 19:25:50] [INFO] Boss hit! HP: 197, Score: 1850
+[2025-11-01 19:25:51] [INFO] Player shot bullet at (270.0, 516.6666666666666)
+[2025-11-01 19:25:51] [INFO] Player shot bullet at (345.0, 516.6666666666666)
+[2025-11-01 19:25:51] [INFO] Player shot bullet at (415.0, 516.6666666666666)
+[2025-11-01 19:25:51] [INFO] Boss hit! HP: 194, Score: 1870
+[2025-11-01 19:25:51] [INFO] Boss hit! HP: 191, Score: 1890
+[2025-11-01 19:25:51] [INFO] Player shot bullet at (465.0, 516.6666666666666)
+[2025-11-01 19:25:51] [INFO] Boss hit! HP: 188, Score: 1910
+[2025-11-01 19:25:52] [INFO] Player shot bullet at (395.0, 516.6666666666666)
+[2025-11-01 19:25:52] [INFO] Boss hit! HP: 185, Score: 1930
+[2025-11-01 19:25:52] [INFO] Player shot bullet at (315.0, 516.6666666666666)
+[2025-11-01 19:25:52] [INFO] Boss hit! HP: 182, Score: 1950
+[2025-11-01 19:25:52] [INFO] Player shot bullet at (245.0, 516.6666666666666)
+[2025-11-01 19:25:52] [INFO] Player shot bullet at (180.0, 516.6666666666666)
+[2025-11-01 19:25:52] [INFO] Boss hit! HP: 179, Score: 1970
+[2025-11-01 19:25:53] [INFO] Player shot bullet at (105.0, 516.6666666666666)
+[2025-11-01 19:25:53] [INFO] Boss hit! HP: 176, Score: 1990
+[2025-11-01 19:25:53] [INFO] Player shot bullet at (35.0, 516.6666666666666)
+[2025-11-01 19:25:53] [INFO] Boss hit! HP: 173, Score: 2010
+[2025-11-01 19:25:53] [INFO] Player shot bullet at (15.0, 516.6666666666666)
+[2025-11-01 19:25:53] [INFO] Player shot bullet at (20.0, 516.6666666666666)
+[2025-11-01 19:25:53] [INFO] Boss hit! HP: 170, Score: 2030
+[2025-11-01 19:25:53] [INFO] Player shot bullet at (20.0, 516.6666666666666)
+[2025-11-01 19:25:54] [INFO] Boss hit! HP: 167, Score: 2050
+[2025-11-01 19:25:54] [INFO] Player shot bullet at (20.0, 516.6666666666666)
+[2025-11-01 19:25:54] [INFO] Boss hit! HP: 164, Score: 2070
+[2025-11-01 19:25:54] [INFO] Boss hit! HP: 161, Score: 2090
+[2025-11-01 19:26:26] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 19:26:26] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 19:26:26] [INFO] Out of lives - Game Over
+[2025-11-01 19:26:26] [ERROR] Game Over: No lives remaining
+[2025-11-01 19:26:26] [INFO] Game ended - Won: false, Final Score: 2090
+[2025-11-01 19:31:49] [INFO] Exiting game...
+[2025-11-01 19:31:49] [INFO] Game stopped
+[2025-11-01 19:31:49] [INFO] Sound manager cleaned up
+[2025-11-01 19:31:49] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 19:31:49
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 19:46:48
+================================================================================
+[2025-11-01 19:46:48] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 19:46:48] [WARNING] Sound file not found: explode.wav
+[2025-11-01 19:46:48] [WARNING] Sound file not found: die.wav
+[2025-11-01 19:46:48] [WARNING] Sound file not found: jump.wav
+[2025-11-01 19:46:48] [WARNING] Sound file not found: hit.wav
+[2025-11-01 19:46:48] [INFO] Sound files loaded successfully
+[2025-11-01 19:46:48] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 19:46:48] [INFO] Initialized 3 stages
+[2025-11-01 19:46:48] [INFO] Game objects initialized
+[2025-11-01 19:46:48] [INFO] Stage setup complete
+[2025-11-01 19:46:48] [INFO] Main menu displayed
+[2025-11-01 19:46:48] [INFO] Preloading game images...
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 19:46:48] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 19:46:48] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 19:46:48] [INFO] Application initialized successfully
+[2025-11-01 19:46:50] [INFO] Starting new game...
+[2025-11-01 19:46:50] [INFO] Initialized 3 stages
+[2025-11-01 19:46:50] [INFO] GameController initialized
+[2025-11-01 19:46:50] [INFO] New game started
+[2025-11-01 19:46:50] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 19:46:50] [INFO] Game started successfully
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 19:48:11
+================================================================================
+[2025-11-01 19:48:11] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 19:48:11] [WARNING] Sound file not found: explode.wav
+[2025-11-01 19:48:11] [WARNING] Sound file not found: die.wav
+[2025-11-01 19:48:11] [WARNING] Sound file not found: jump.wav
+[2025-11-01 19:48:11] [WARNING] Sound file not found: hit.wav
+[2025-11-01 19:48:11] [INFO] Sound files loaded successfully
+[2025-11-01 19:48:11] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 19:48:11] [INFO] Initialized 3 stages
+[2025-11-01 19:48:11] [INFO] Game objects initialized
+[2025-11-01 19:48:11] [INFO] Stage setup complete
+[2025-11-01 19:48:11] [INFO] Main menu displayed
+[2025-11-01 19:48:11] [INFO] Preloading game images...
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 19:48:11] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 19:48:11] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 19:48:11] [INFO] Application initialized successfully
+[2025-11-01 19:48:13] [INFO] Starting new game...
+[2025-11-01 19:48:13] [INFO] Initialized 3 stages
+[2025-11-01 19:48:13] [INFO] GameController initialized
+[2025-11-01 19:48:13] [INFO] New game started
+[2025-11-01 19:48:13] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 19:48:13] [INFO] Game started successfully
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 19:55:02
+================================================================================
+[2025-11-01 19:55:02] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 19:55:02] [WARNING] Sound file not found: explode.wav
+[2025-11-01 19:55:02] [WARNING] Sound file not found: die.wav
+[2025-11-01 19:55:02] [WARNING] Sound file not found: jump.wav
+[2025-11-01 19:55:02] [WARNING] Sound file not found: hit.wav
+[2025-11-01 19:55:02] [INFO] Sound files loaded successfully
+[2025-11-01 19:55:02] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 19:55:02] [INFO] Initialized 3 stages
+[2025-11-01 19:55:02] [INFO] Game objects initialized
+[2025-11-01 19:55:02] [INFO] Stage setup complete
+[2025-11-01 19:55:02] [INFO] Main menu displayed
+[2025-11-01 19:55:02] [INFO] Preloading game images...
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 19:55:02] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 19:55:02] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 19:55:02] [INFO] Application initialized successfully
+[2025-11-01 19:55:19] [INFO] Starting new game...
+[2025-11-01 19:55:19] [INFO] Initialized 3 stages
+[2025-11-01 19:55:19] [INFO] GameController initialized
+[2025-11-01 19:55:19] [INFO] New game started
+[2025-11-01 19:55:19] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 19:55:19] [INFO] Game started successfully
+[2025-11-01 19:55:20] [INFO] Player jumped
+[2025-11-01 19:55:20] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 19:55:20] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 19:55:20] [INFO] Player respawned
+[2025-11-01 19:55:20] [ERROR] Unexpected error in game loop: null
+[2025-11-01 19:55:20] [INFO] Player jumped
+[2025-11-01 19:55:21] [INFO] Player jumped
+[2025-11-01 19:55:22] [INFO] Player jumped
+[2025-11-01 19:55:22] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 19:55:22] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 19:55:22] [INFO] Player respawned
+[2025-11-01 19:55:22] [INFO] Player jumped
+[2025-11-01 19:55:23] [INFO] Player jumped
+[2025-11-01 19:55:24] [INFO] Player jumped
+[2025-11-01 19:55:24] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 19:55:24] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 19:55:24] [INFO] Out of lives - Game Over
+[2025-11-01 19:55:24] [ERROR] Game Over: No lives remaining
+[2025-11-01 19:55:24] [INFO] Game ended - Won: false, Final Score: 0
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 19:56:49
+================================================================================
+[2025-11-01 19:56:49] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 19:56:49] [WARNING] Sound file not found: explode.wav
+[2025-11-01 19:56:49] [WARNING] Sound file not found: die.wav
+[2025-11-01 19:56:49] [WARNING] Sound file not found: jump.wav
+[2025-11-01 19:56:49] [WARNING] Sound file not found: hit.wav
+[2025-11-01 19:56:49] [INFO] Sound files loaded successfully
+[2025-11-01 19:56:49] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 19:56:49] [INFO] Initialized 3 stages
+[2025-11-01 19:56:49] [INFO] Game objects initialized
+[2025-11-01 19:56:49] [INFO] Stage setup complete
+[2025-11-01 19:56:49] [INFO] Main menu displayed
+[2025-11-01 19:56:49] [INFO] Preloading game images...
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 19:56:49] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 19:56:49] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 19:56:49] [INFO] Application initialized successfully
+[2025-11-01 19:56:51] [INFO] Starting new game...
+[2025-11-01 19:56:51] [INFO] Initialized 3 stages
+[2025-11-01 19:56:51] [INFO] GameController initialized
+[2025-11-01 19:56:51] [INFO] New game started
+[2025-11-01 19:56:51] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 19:56:51] [INFO] Game started successfully
+[2025-11-01 19:56:53] [INFO] Player jumped
+[2025-11-01 19:56:53] [INFO] Player jumped
+[2025-11-01 19:56:54] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 19:56:54] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 19:56:54] [INFO] Player respawned
+[2025-11-01 19:56:54] [INFO] Player jumped
+[2025-11-01 19:56:55] [INFO] Player jumped
+[2025-11-01 19:56:55] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 19:56:55] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 19:56:55] [INFO] Player respawned
+[2025-11-01 19:56:55] [INFO] Player jumped
+[2025-11-01 19:56:56] [INFO] Player jumped
+[2025-11-01 19:56:56] [INFO] Player jumped
+[2025-11-01 19:56:57] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 19:56:57] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 19:56:57] [INFO] Out of lives - Game Over
+[2025-11-01 19:56:57] [ERROR] Game Over: No lives remaining
+[2025-11-01 19:56:57] [INFO] Game ended - Won: false, Final Score: 0
+[2025-11-01 19:57:00] [INFO] Exiting game...
+[2025-11-01 19:57:00] [INFO] Game stopped
+[2025-11-01 19:57:00] [INFO] Sound manager cleaned up
+[2025-11-01 19:57:00] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 19:57:00
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 20:19:38
+================================================================================
+[2025-11-01 20:19:38] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 20:19:38] [WARNING] Sound file not found: explode.wav
+[2025-11-01 20:19:38] [WARNING] Sound file not found: die.wav
+[2025-11-01 20:19:38] [WARNING] Sound file not found: jump.wav
+[2025-11-01 20:19:38] [WARNING] Sound file not found: hit.wav
+[2025-11-01 20:19:38] [INFO] Sound files loaded successfully
+[2025-11-01 20:19:38] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 20:19:38] [INFO] Initialized 3 stages
+[2025-11-01 20:19:38] [INFO] Game objects initialized
+[2025-11-01 20:19:38] [INFO] Stage setup complete
+[2025-11-01 20:19:38] [INFO] Main menu displayed
+[2025-11-01 20:19:38] [INFO] Preloading game images...
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 20:19:38] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 20:19:38] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 20:19:38] [INFO] Application initialized successfully
+[2025-11-01 20:19:40] [INFO] Starting new game...
+[2025-11-01 20:19:40] [INFO] Initialized 3 stages
+[2025-11-01 20:19:40] [INFO] GameController initialized (no-scroll mode)
+[2025-11-01 20:19:40] [INFO] New game started
+[2025-11-01 20:19:40] [INFO] Game started (stage 1)
+[2025-11-01 20:19:40] [INFO] Game started successfully
+[2025-11-01 20:19:50] [INFO] Advanced to stage 2
+[2025-11-01 20:19:53] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 20:19:53] [ERROR] Unexpected error: null
+[2025-11-01 20:19:55] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 20:19:55] [ERROR] Unexpected error: null
+[2025-11-01 20:19:57] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 20:19:57] [INFO] Out of lives - Game Over
+[2025-11-01 20:19:57] [ERROR] Handled exception: No lives remaining
+[2025-11-01 20:20:21] [INFO] Exiting game...
+[2025-11-01 20:20:21] [INFO] Sound manager cleaned up
+[2025-11-01 20:20:21] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 20:20:21
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 20:22:10
+================================================================================
+[2025-11-01 20:22:10] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 20:22:10] [WARNING] Sound file not found: explode.wav
+[2025-11-01 20:22:10] [WARNING] Sound file not found: die.wav
+[2025-11-01 20:22:10] [WARNING] Sound file not found: jump.wav
+[2025-11-01 20:22:10] [WARNING] Sound file not found: hit.wav
+[2025-11-01 20:22:10] [INFO] Sound files loaded successfully
+[2025-11-01 20:22:10] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 20:22:10] [INFO] Initialized 3 stages
+[2025-11-01 20:22:10] [INFO] Game objects initialized
+[2025-11-01 20:22:10] [INFO] Stage setup complete
+[2025-11-01 20:22:10] [INFO] Main menu displayed
+[2025-11-01 20:22:10] [INFO] Preloading game images...
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 20:22:10] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 20:22:10] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 20:22:10] [INFO] Application initialized successfully
+[2025-11-01 20:22:11] [INFO] Starting new game...
+[2025-11-01 20:22:11] [INFO] Initialized 3 stages
+[2025-11-01 20:22:11] [INFO] GameController initialized (no-scroll mode)
+[2025-11-01 20:22:11] [INFO] New game started
+[2025-11-01 20:22:11] [INFO] Game started (stage 1)
+[2025-11-01 20:22:11] [INFO] Game started successfully
+[2025-11-01 20:22:20] [INFO] Advanced to stage 2
+[2025-11-01 20:22:26] [INFO] Advanced to stage 3
+[2025-11-01 20:22:33] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 20:22:33] [ERROR] Unexpected error: null
+[2025-11-01 20:22:38] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 20:22:38] [ERROR] Unexpected error: null
+[2025-11-01 20:22:41] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 20:22:41] [INFO] Out of lives - Game Over
+[2025-11-01 20:22:41] [ERROR] Handled exception: No lives remaining
+[2025-11-01 20:22:50] [INFO] Exiting game...
+[2025-11-01 20:22:50] [INFO] Sound manager cleaned up
+[2025-11-01 20:22:50] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 20:22:50
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 20:23:53
+================================================================================
+[2025-11-01 20:23:53] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 20:23:53] [WARNING] Sound file not found: explode.wav
+[2025-11-01 20:23:53] [WARNING] Sound file not found: die.wav
+[2025-11-01 20:23:53] [WARNING] Sound file not found: jump.wav
+[2025-11-01 20:23:53] [WARNING] Sound file not found: hit.wav
+[2025-11-01 20:23:53] [INFO] Sound files loaded successfully
+[2025-11-01 20:23:53] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 20:23:53] [INFO] Initialized 3 stages
+[2025-11-01 20:23:53] [INFO] Game objects initialized
+[2025-11-01 20:23:53] [INFO] Stage setup complete
+[2025-11-01 20:23:53] [INFO] Main menu displayed
+[2025-11-01 20:23:53] [INFO] Preloading game images...
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 20:23:53] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 20:23:53] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 20:23:53] [INFO] Application initialized successfully
+[2025-11-01 20:23:56] [INFO] Starting new game...
+[2025-11-01 20:23:56] [INFO] Initialized 3 stages
+[2025-11-01 20:23:56] [INFO] GameController initialized (no-scroll mode)
+[2025-11-01 20:23:56] [INFO] New game started
+[2025-11-01 20:23:56] [INFO] Game started (stage 1)
+[2025-11-01 20:23:56] [INFO] Game started successfully
+[2025-11-01 20:24:02] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 20:24:05] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 20:24:07] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 20:24:07] [INFO] Out of lives - Game Over
+[2025-11-01 20:24:07] [ERROR] Handled exception: No lives remaining
+[2025-11-01 20:24:11] [INFO] Exiting game...
+[2025-11-01 20:24:11] [INFO] Sound manager cleaned up
+[2025-11-01 20:24:11] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 20:24:11
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 20:24:38
+================================================================================
+[2025-11-01 20:24:38] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 20:24:38] [WARNING] Sound file not found: explode.wav
+[2025-11-01 20:24:38] [WARNING] Sound file not found: die.wav
+[2025-11-01 20:24:38] [WARNING] Sound file not found: jump.wav
+[2025-11-01 20:24:38] [WARNING] Sound file not found: hit.wav
+[2025-11-01 20:24:38] [INFO] Sound files loaded successfully
+[2025-11-01 20:24:38] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 20:24:38] [INFO] Initialized 3 stages
+[2025-11-01 20:24:38] [INFO] Game objects initialized
+[2025-11-01 20:24:39] [INFO] Stage setup complete
+[2025-11-01 20:24:39] [INFO] Main menu displayed
+[2025-11-01 20:24:39] [INFO] Preloading game images...
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 20:24:39] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 20:24:39] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 20:24:39] [INFO] Application initialized successfully
+[2025-11-01 20:24:41] [INFO] Starting new game...
+[2025-11-01 20:24:41] [INFO] Initialized 3 stages
+[2025-11-01 20:24:41] [INFO] GameController initialized
+[2025-11-01 20:24:41] [INFO] New game started
+[2025-11-01 20:24:41] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 20:24:41] [INFO] Game started successfully
+[2025-11-01 20:24:41] [INFO] Player jumped
+[2025-11-01 20:24:43] [INFO] Player shot bullet at (350.0, 516.6666666666666)
+[2025-11-01 20:24:43] [INFO] Player shot bullet at (450.0, 516.6666666666666)
+[2025-11-01 20:24:43] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 20:24:43] [INFO] Player shot bullet at (510.0, 516.6666666666666)
+[2025-11-01 20:24:43] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 20:24:43] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 20:24:44] [INFO] Player shot bullet at (665.0, 516.6666666666666)
+[2025-11-01 20:24:44] [INFO] Boss hit! HP: 38, Score: 40
+[2025-11-01 20:24:44] [INFO] Player shot bullet at (730.0, 516.6666666666666)
+[2025-11-01 20:24:44] [INFO] Boss hit! HP: 35, Score: 50
+[2025-11-01 20:24:44] [INFO] Player shot bullet at (795.0, 516.6666666666666)
+[2025-11-01 20:24:44] [INFO] Boss hit! HP: 32, Score: 60
+[2025-11-01 20:24:44] [INFO] Player shot bullet at (815.0, 516.6666666666666)
+[2025-11-01 20:24:44] [INFO] Boss hit! HP: 29, Score: 70
+[2025-11-01 20:24:45] [INFO] Player shot bullet at (750.0, 516.6666666666666)
+[2025-11-01 20:24:45] [INFO] Boss hit! HP: 26, Score: 80
+[2025-11-01 20:24:45] [INFO] Player shot bullet at (655.0, 516.6666666666666)
+[2025-11-01 20:24:45] [INFO] Boss hit! HP: 23, Score: 90
+[2025-11-01 20:24:45] [INFO] Player shot bullet at (590.0, 516.6666666666666)
+[2025-11-01 20:24:45] [INFO] Boss hit! HP: 20, Score: 100
+[2025-11-01 20:24:45] [INFO] Player shot bullet at (500.0, 516.6666666666666)
+[2025-11-01 20:24:46] [INFO] Boss hit! HP: 17, Score: 110
+[2025-11-01 20:24:46] [INFO] Player shot bullet at (440.0, 516.6666666666666)
+[2025-11-01 20:24:46] [INFO] Boss hit! HP: 14, Score: 120
+[2025-11-01 20:24:46] [INFO] Player shot bullet at (530.0, 516.6666666666666)
+[2025-11-01 20:24:46] [INFO] Boss hit! HP: 11, Score: 130
+[2025-11-01 20:24:46] [INFO] Player shot bullet at (555.0, 516.6666666666666)
+[2025-11-01 20:24:46] [INFO] Boss hit! HP: 8, Score: 140
+[2025-11-01 20:24:46] [INFO] Player shot bullet at (465.0, 516.6666666666666)
+[2025-11-01 20:24:47] [INFO] Boss hit! HP: 5, Score: 150
+[2025-11-01 20:24:47] [INFO] Player shot bullet at (410.0, 516.6666666666666)
+[2025-11-01 20:24:47] [INFO] Boss hit! HP: 2, Score: 160
+[2025-11-01 20:24:47] [INFO] Player shot bullet at (510.0, 516.6666666666666)
+[2025-11-01 20:24:47] [INFO] Boss hit! HP: 0, Score: 170
+[2025-11-01 20:24:47] [INFO] Boss defeated! Score: 170
+[2025-11-01 20:24:47] [INFO] Advanced to stage 2
+[2025-11-01 20:24:47] [INFO] Moving to stage 2
+[2025-11-01 20:24:47] [INFO] Player shot bullet at (170.0, 516.6666666666666)
+[2025-11-01 20:24:48] [INFO] Player shot bullet at (235.0, 516.6666666666666)
+[2025-11-01 20:24:48] [INFO] Player shot bullet at (300.0, 516.6666666666666)
+[2025-11-01 20:24:48] [INFO] Player shot bullet at (395.0, 516.6666666666666)
+[2025-11-01 20:24:49] [INFO] Boss hit! HP: 67, Score: 685
+[2025-11-01 20:24:49] [INFO] Boss hit! HP: 64, Score: 700
+[2025-11-01 20:24:49] [INFO] Player jumped
+[2025-11-01 20:24:50] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 20:24:50] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 20:24:50] [INFO] Player respawned
+[2025-11-01 20:24:50] [ERROR] Unexpected error in game loop: null
+[2025-11-01 20:24:50] [INFO] Player jumped
+[2025-11-01 20:24:51] [INFO] Player jumped
+[2025-11-01 20:24:52] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 20:24:52] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 20:24:52] [INFO] Player respawned
+[2025-11-01 20:24:52] [ERROR] Unexpected error in game loop: null
+[2025-11-01 20:24:53] [INFO] Player jumped
+[2025-11-01 20:24:55] [INFO] Player jumped
+[2025-11-01 20:24:55] [INFO] Player hit! Lives remaining: 0
+[2025-11-01 20:24:55] [INFO] Life lost. Remaining lives: 0
+[2025-11-01 20:24:55] [INFO] Out of lives - Game Over
+[2025-11-01 20:24:55] [ERROR] Game Over: No lives remaining
+[2025-11-01 20:24:55] [INFO] Game ended - Won: false, Final Score: 700
+[2025-11-01 20:24:58] [INFO] Exiting game...
+[2025-11-01 20:24:58] [INFO] Game stopped
+[2025-11-01 20:24:58] [INFO] Sound manager cleaned up
+[2025-11-01 20:24:58] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 20:24:58
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 20:29:01
+================================================================================
+[2025-11-01 20:29:01] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 20:29:01] [WARNING] Sound file not found: explode.wav
+[2025-11-01 20:29:01] [WARNING] Sound file not found: die.wav
+[2025-11-01 20:29:01] [WARNING] Sound file not found: jump.wav
+[2025-11-01 20:29:01] [WARNING] Sound file not found: hit.wav
+[2025-11-01 20:29:01] [INFO] Sound files loaded successfully
+[2025-11-01 20:29:01] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 20:29:01] [INFO] Initialized 3 stages
+[2025-11-01 20:29:01] [INFO] Game objects initialized
+[2025-11-01 20:29:01] [INFO] Stage setup complete
+[2025-11-01 20:29:01] [INFO] Main menu displayed
+[2025-11-01 20:29:01] [INFO] Preloading game images...
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 20:29:01] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 20:29:01] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 20:29:01] [INFO] Application initialized successfully
+[2025-11-01 20:29:02] [INFO] Starting new game...
+[2025-11-01 20:29:02] [INFO] Initialized 3 stages
+[2025-11-01 20:29:02] [INFO] GameController initialized
+[2025-11-01 20:29:02] [INFO] New game started
+[2025-11-01 20:29:02] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 20:29:02] [INFO] Game started successfully
+[2025-11-01 20:29:05] [INFO] Player jumped
+[2025-11-01 20:29:05] [INFO] Player jumped
+[2025-11-01 20:29:06] [INFO] Player jumped
+[2025-11-01 20:29:06] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 20:29:06] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 20:29:06] [INFO] Player respawned
+[2025-11-01 20:29:06] [ERROR] Unexpected error in game loop: null
+[2025-11-01 20:29:07] [INFO] Player jumped
+[2025-11-01 20:29:09] [INFO] Exiting game...
+[2025-11-01 20:29:09] [INFO] Game stopped
+[2025-11-01 20:29:09] [INFO] Sound manager cleaned up
+[2025-11-01 20:29:09] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 20:29:09
+================================================================================
+================================================================================
+NEW GAME SESSION STARTED: 2025-11-01 20:34:12
+================================================================================
+[2025-11-01 20:34:12] [WARNING] Sound file not found: shoot.wav
+[2025-11-01 20:34:12] [WARNING] Sound file not found: explode.wav
+[2025-11-01 20:34:12] [WARNING] Sound file not found: die.wav
+[2025-11-01 20:34:12] [WARNING] Sound file not found: jump.wav
+[2025-11-01 20:34:12] [WARNING] Sound file not found: hit.wav
+[2025-11-01 20:34:12] [INFO] Sound files loaded successfully
+[2025-11-01 20:34:12] [INFO] === CONTRA BOSS FIGHTS STARTING ===
+[2025-11-01 20:34:12] [INFO] Initialized 3 stages
+[2025-11-01 20:34:12] [INFO] Game objects initialized
+[2025-11-01 20:34:12] [INFO] Stage setup complete
+[2025-11-01 20:34:12] [INFO] Main menu displayed
+[2025-11-01 20:34:12] [INFO] Preloading game images...
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/player/player_sprite.png
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/bosses/boss1.png
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/bosses/boss2.png
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/bosses/boss3.png
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/bullets/player_bullet.png
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/bullets/enemy_bullet.png
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/effects/explosion.png
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/backgrounds/stage1_bg.png
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/backgrounds/stage2_bg.png
+[2025-11-01 20:34:12] [WARNING] Image not found: /images/backgrounds/stage3_bg.png
+[2025-11-01 20:34:12] [INFO] Preloading complete. Cached images: 0
+[2025-11-01 20:34:12] [INFO] Application initialized successfully
+[2025-11-01 20:34:16] [INFO] Starting new game...
+[2025-11-01 20:34:16] [INFO] Initialized 3 stages
+[2025-11-01 20:34:16] [INFO] GameController initialized
+[2025-11-01 20:34:16] [INFO] New game started
+[2025-11-01 20:34:16] [INFO] Game started - Lives: 3, Stage: 1
+[2025-11-01 20:34:16] [INFO] Game started successfully
+[2025-11-01 20:34:17] [INFO] Player jumped
+[2025-11-01 20:34:17] [INFO] Player hit! Lives remaining: 2
+[2025-11-01 20:34:17] [INFO] Life lost. Remaining lives: 2
+[2025-11-01 20:34:17] [INFO] Player respawned
+[2025-11-01 20:34:17] [ERROR] Unexpected error in game loop: null
+[2025-11-01 20:34:17] [INFO] Player jumped
+[2025-11-01 20:34:17] [INFO] Player shot bullet at (210.0, 414.0666666666668)
+[2025-11-01 20:34:18] [INFO] Player shot bullet at (230.0, 516.6666666666666)
+[2025-11-01 20:34:18] [INFO] Player shot bullet at (255.0, 516.6666666666666)
+[2025-11-01 20:34:18] [INFO] Boss hit! HP: 47, Score: 10
+[2025-11-01 20:34:18] [INFO] Player shot bullet at (255.0, 516.6666666666666)
+[2025-11-01 20:34:18] [INFO] Boss hit! HP: 44, Score: 20
+[2025-11-01 20:34:18] [INFO] Player shot bullet at (255.0, 516.6666666666666)
+[2025-11-01 20:34:19] [INFO] Boss hit! HP: 41, Score: 30
+[2025-11-01 20:34:19] [INFO] Player shot bullet at (255.0, 516.6666666666666)
+[2025-11-01 20:34:19] [INFO] Boss hit! HP: 38, Score: 40
+[2025-11-01 20:34:19] [INFO] Boss hit! HP: 35, Score: 50
+[2025-11-01 20:34:19] [INFO] Player shot bullet at (255.0, 516.6666666666666)
+[2025-11-01 20:34:19] [INFO] Boss hit! HP: 32, Score: 60
+[2025-11-01 20:34:19] [INFO] Player shot bullet at (295.0, 516.6666666666666)
+[2025-11-01 20:34:20] [INFO] Player shot bullet at (360.0, 516.6666666666666)
+[2025-11-01 20:34:20] [INFO] Boss hit! HP: 29, Score: 70
+[2025-11-01 20:34:20] [INFO] Boss hit! HP: 26, Score: 80
+[2025-11-01 20:34:20] [INFO] Player shot bullet at (450.0, 516.6666666666666)
+[2025-11-01 20:34:20] [INFO] Boss hit! HP: 23, Score: 90
+[2025-11-01 20:34:20] [INFO] Player shot bullet at (520.0, 516.6666666666666)
+[2025-11-01 20:34:20] [INFO] Boss hit! HP: 20, Score: 100
+[2025-11-01 20:34:20] [INFO] Boss hit! HP: 17, Score: 110
+[2025-11-01 20:34:20] [INFO] Player shot bullet at (585.0, 516.6666666666666)
+[2025-11-01 20:34:20] [INFO] Boss hit! HP: 14, Score: 120
+[2025-11-01 20:34:20] [INFO] Player shot bullet at (645.0, 516.6666666666666)
+[2025-11-01 20:34:21] [INFO] Boss hit! HP: 11, Score: 130
+[2025-11-01 20:34:21] [INFO] Player shot bullet at (710.0, 516.6666666666666)
+[2025-11-01 20:34:21] [INFO] Boss hit! HP: 8, Score: 140
+[2025-11-01 20:34:21] [INFO] Player shot bullet at (770.0, 516.6666666666666)
+[2025-11-01 20:34:21] [INFO] Boss hit! HP: 5, Score: 150
+[2025-11-01 20:34:21] [INFO] Player shot bullet at (835.0, 516.6666666666666)
+[2025-11-01 20:34:21] [INFO] Player shot bullet at (895.0, 516.6666666666666)
+[2025-11-01 20:34:21] [INFO] Boss hit! HP: 2, Score: 160
+[2025-11-01 20:34:22] [INFO] Player shot bullet at (915.0, 516.6666666666666)
+[2025-11-01 20:34:22] [INFO] Boss hit! HP: 0, Score: 170
+[2025-11-01 20:34:22] [INFO] Boss defeated! Score: 170
+[2025-11-01 20:34:22] [INFO] Advanced to stage 2
+[2025-11-01 20:34:22] [INFO] Moving to stage 2
+[2025-11-01 20:34:22] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 20:34:22] [INFO] Boss hit! HP: 67, Score: 685
+[2025-11-01 20:34:22] [INFO] Player shot bullet at (115.0, 516.6666666666666)
+[2025-11-01 20:34:22] [INFO] Player shot bullet at (50.0, 516.6666666666666)
+[2025-11-01 20:34:22] [INFO] Player shot bullet at (50.0, 516.6666666666666)
+[2025-11-01 20:34:23] [INFO] Player shot bullet at (140.0, 516.6666666666666)
+[2025-11-01 20:34:23] [INFO] Player jumped
+[2025-11-01 20:34:23] [INFO] Player shot bullet at (200.0, 476.4666666666667)
+[2025-11-01 20:34:23] [INFO] Player shot bullet at (260.0, 387.66666666666674)
+[2025-11-01 20:34:23] [INFO] Player shot bullet at (325.0, 421.46666666666675)
+[2025-11-01 20:34:23] [INFO] Player jumped
+[2025-11-01 20:34:24] [INFO] Player shot bullet at (385.0, 476.4666666666667)
+[2025-11-01 20:34:24] [INFO] Boss hit! HP: 64, Score: 700
+[2025-11-01 20:34:24] [INFO] Boss hit! HP: 61, Score: 715
+[2025-11-01 20:34:24] [INFO] Boss hit! HP: 58, Score: 730
+[2025-11-01 20:34:24] [INFO] Player shot bullet at (450.0, 385.46666666666675)
+[2025-11-01 20:34:24] [INFO] Boss hit! HP: 55, Score: 745
+[2025-11-01 20:34:24] [INFO] Player shot bullet at (510.0, 421.46666666666675)
+[2025-11-01 20:34:24] [INFO] Boss hit! HP: 52, Score: 760
+[2025-11-01 20:34:24] [INFO] Player jumped
+[2025-11-01 20:34:24] [INFO] Boss hit! HP: 49, Score: 775
+[2025-11-01 20:34:24] [INFO] Player shot bullet at (575.0, 464.6666666666667)
+[2025-11-01 20:34:24] [INFO] Boss hit! HP: 46, Score: 790
+[2025-11-01 20:34:25] [INFO] Player shot bullet at (680.0, 401.66666666666674)
+[2025-11-01 20:34:25] [INFO] Boss hit! HP: 43, Score: 805
+[2025-11-01 20:34:25] [INFO] Player jumped
+[2025-11-01 20:34:25] [INFO] Player shot bullet at (745.0, 502.4666666666667)
+[2025-11-01 20:34:25] [INFO] Boss hit! HP: 40, Score: 820
+[2025-11-01 20:34:25] [INFO] Player shot bullet at (710.0, 394.46666666666675)
+[2025-11-01 20:34:25] [INFO] Player shot bullet at (645.0, 407.46666666666675)
+[2025-11-01 20:34:25] [INFO] Boss hit! HP: 37, Score: 835
+[2025-11-01 20:34:25] [INFO] Boss hit! HP: 34, Score: 850
+[2025-11-01 20:34:25] [INFO] Player jumped
+[2025-11-01 20:34:25] [INFO] Player shot bullet at (580.0, 489.0666666666667)
+[2025-11-01 20:34:25] [INFO] Boss hit! HP: 31, Score: 865
+[2025-11-01 20:34:26] [INFO] Player shot bullet at (510.0, 396.66666666666674)
+[2025-11-01 20:34:26] [INFO] Boss hit! HP: 28, Score: 880
+[2025-11-01 20:34:26] [INFO] Player hit! Lives remaining: 1
+[2025-11-01 20:34:26] [INFO] Life lost. Remaining lives: 1
+[2025-11-01 20:34:26] [INFO] Player respawned
+[2025-11-01 20:34:26] [ERROR] Unexpected error in game loop: null
+[2025-11-01 20:34:26] [INFO] Player jumped
+[2025-11-01 20:34:26] [INFO] Player shot bullet at (120.0, 516.6666666666666)
+[2025-11-01 20:34:26] [INFO] Boss hit! HP: 25, Score: 895
+[2025-11-01 20:34:26] [INFO] Player shot bullet at (155.0, 399.0666666666668)
+[2025-11-01 20:34:26] [INFO] Player shot bullet at (215.0, 401.66666666666674)
+[2025-11-01 20:34:27] [INFO] Player jumped
+[2025-11-01 20:34:27] [INFO] Player shot bullet at (215.0, 404.46666666666675)
+[2025-11-01 20:34:27] [INFO] Boss hit! HP: 22, Score: 910
+[2025-11-01 20:34:27] [INFO] Boss hit! HP: 19, Score: 925
+[2025-11-01 20:34:27] [INFO] Player shot bullet at (215.0, 396.66666666666674)
+[2025-11-01 20:34:27] [INFO] Boss hit! HP: 16, Score: 940
+[2025-11-01 20:34:27] [INFO] Player jumped
+[2025-11-01 20:34:27] [INFO] Player shot bullet at (215.0, 516.6666666666666)
+[2025-11-01 20:34:27] [INFO] Boss hit! HP: 13, Score: 955
+[2025-11-01 20:34:28] [INFO] Player shot bullet at (280.0, 389.0666666666668)
+[2025-11-01 20:34:28] [INFO] Boss hit! HP: 10, Score: 970
+[2025-11-01 20:34:28] [INFO] Player shot bullet at (345.0, 495.6666666666668)
+[2025-11-01 20:34:28] [INFO] Player jumped
+[2025-11-01 20:34:28] [INFO] Player shot bullet at (445.0, 383.46666666666675)
+[2025-11-01 20:34:28] [INFO] Boss hit! HP: 7, Score: 985
+[2025-11-01 20:34:28] [INFO] Boss hit! HP: 4, Score: 1000
+[2025-11-01 20:34:28] [INFO] Player jumped
+[2025-11-01 20:34:28] [INFO] Boss hit! HP: 1, Score: 1015
+[2025-11-01 20:34:29] [INFO] Player shot bullet at (585.0, 417.66666666666674)
+[2025-11-01 20:34:29] [INFO] Boss hit! HP: 0, Score: 1030
+[2025-11-01 20:34:29] [INFO] Boss defeated! Score: 1030
+[2025-11-01 20:34:29] [INFO] Advanced to stage 3
+[2025-11-01 20:34:29] [INFO] Moving to stage 3
+[2025-11-01 20:34:29] [INFO] Player jumped
+[2025-11-01 20:34:29] [INFO] Boss hit! HP: 197, Score: 1850
+[2025-11-01 20:34:29] [INFO] Player shot bullet at (150.0, 453.6666666666667)
+[2025-11-01 20:34:29] [INFO] Player shot bullet at (215.0, 383.46666666666675)
+[2025-11-01 20:34:29] [INFO] Player jumped
+[2025-11-01 20:34:29] [INFO] Player shot bullet at (300.0, 516.6666666666666)
+[2025-11-01 20:34:29] [INFO] Boss hit! HP: 194, Score: 1870
+[2025-11-01 20:34:30] [INFO] Player shot bullet at (370.0, 390.66666666666674)
+[2025-11-01 20:34:30] [INFO] Boss hit! HP: 191, Score: 1890
+[2025-11-01 20:34:30] [INFO] Player shot bullet at (430.0, 407.46666666666675)
+[2025-11-01 20:34:30] [INFO] Boss hit! HP: 188, Score: 1910
+[2025-11-01 20:34:30] [INFO] Boss hit! HP: 185, Score: 1930
+[2025-11-01 20:34:30] [INFO] Player jumped
+[2025-11-01 20:34:30] [INFO] Player shot bullet at (510.0, 453.6666666666667)
+[2025-11-01 20:34:30] [INFO] Player shot bullet at (570.0, 384.0666666666668)
+[2025-11-01 20:34:30] [INFO] Boss hit! HP: 182, Score: 1950
+[2025-11-01 20:34:30] [INFO] Boss hit! HP: 179, Score: 1970
+[2025-11-01 20:34:30] [INFO] Player shot bullet at (635.0, 438.66666666666674)
+[2025-11-01 20:34:31] [INFO] Player jumped
+[2025-11-01 20:34:31] [INFO] Player shot bullet at (685.0, 387.66666666666674)
+[2025-11-01 20:34:31] [INFO] Boss hit! HP: 176, Score: 1990
+[2025-11-01 20:34:31] [INFO] Player shot bullet at (685.0, 459.0666666666668)
+[2025-11-01 20:34:31] [INFO] Player jumped
+[2025-11-01 20:34:31] [INFO] Boss hit! HP: 173, Score: 2010
+[2025-11-01 20:34:31] [INFO] Player shot bullet at (685.0, 425.46666666666675)
+[2025-11-01 20:34:32] [INFO] Player shot bullet at (655.0, 401.66666666666674)
+[2025-11-01 20:34:32] [INFO] Boss hit! HP: 170, Score: 2030
+[2025-11-01 20:34:32] [INFO] Player jumped
+[2025-11-01 20:34:32] [INFO] Player shot bullet at (635.0, 502.4666666666667)
+[2025-11-01 20:34:32] [INFO] Boss hit! HP: 167, Score: 2050
+[2025-11-01 20:34:32] [INFO] Boss hit! HP: 164, Score: 2070
+[2025-11-01 20:34:32] [INFO] Player shot bullet at (635.0, 383.66666666666674)
+[2025-11-01 20:34:32] [INFO] Boss hit! HP: 161, Score: 2090
+[2025-11-01 20:34:32] [INFO] Player shot bullet at (635.0, 509.4666666666668)
+[2025-11-01 20:34:32] [INFO] Boss hit! HP: 158, Score: 2110
+[2025-11-01 20:34:32] [INFO] Player jumped
+[2025-11-01 20:34:33] [INFO] Player shot bullet at (635.0, 392.46666666666675)
+[2025-11-01 20:34:33] [INFO] Boss hit! HP: 155, Score: 2130
+[2025-11-01 20:34:33] [INFO] Boss hit! HP: 152, Score: 2150
+[2025-11-01 20:34:33] [INFO] Player jumped
+[2025-11-01 20:34:33] [INFO] Player shot bullet at (635.0, 516.6666666666666)
+[2025-11-01 20:34:33] [INFO] Player shot bullet at (635.0, 387.66666666666674)
+[2025-11-01 20:34:33] [INFO] Boss hit! HP: 149, Score: 2170
+[2025-11-01 20:34:33] [INFO] Boss hit! HP: 146, Score: 2190
+[2025-11-01 20:34:33] [INFO] Player shot bullet at (635.0, 421.46666666666675)
+[2025-11-01 20:34:34] [INFO] Boss hit! HP: 143, Score: 2210
+[2025-11-01 20:34:34] [INFO] Player shot bullet at (635.0, 516.6666666666666)
+[2025-11-01 20:34:34] [INFO] Player jumped
+[2025-11-01 20:34:34] [INFO] Player shot bullet at (635.0, 425.46666666666675)
+[2025-11-01 20:34:34] [INFO] Boss hit! HP: 140, Score: 2230
+[2025-11-01 20:34:34] [INFO] Boss hit! HP: 137, Score: 2250
+[2025-11-01 20:34:34] [INFO] Player shot bullet at (635.0, 470.4666666666668)
+[2025-11-01 20:34:35] [INFO] Player shot bullet at (610.0, 516.6666666666666)
+[2025-11-01 20:34:35] [INFO] Boss hit! HP: 134, Score: 2270
+[2025-11-01 20:34:35] [INFO] Player shot bullet at (530.0, 516.6666666666666)
+[2025-11-01 20:34:35] [INFO] Boss hit! HP: 131, Score: 2290
+[2025-11-01 20:34:36] [INFO] Boss hit! HP: 128, Score: 2310
+[2025-11-01 20:34:37] [INFO] Exiting game...
+[2025-11-01 20:34:37] [INFO] Game stopped
+[2025-11-01 20:34:37] [INFO] Sound manager cleaned up
+[2025-11-01 20:34:37] [INFO] Image cache cleared
+================================================================================
+GAME SESSION ENDED: 2025-11-01 20:34:37
+================================================================================
